@@ -220,7 +220,7 @@
     "tests/server_replay/cell_games.test.mjs": "unpublished",
     "docs/product/SERVER_OPERATION_STORAGE.md": "changed",
     "docs/product/SERVER_ACCESS_POLICY.md": "same",
-    "server/playfab/src/operation_journal.mjs": "same",
+    "server/playfab/src/operation_journal.mjs": "changed",
     "docs/product/SERVER_COMPENSATION.md": "changed",
     "docs/product/SERVER_OPERATIONS_OBSERVABILITY.md": "same",
     "docs/product/SERVER_OPERATIONS_RELEASE_GATES.md": "changed",
@@ -241,29 +241,22 @@
     "docs/product/CAMPAIGN_ATTACK_ROTATION_IMPLEMENTATION.md": "unpublished",
     "src/campaign/formation_run.gd": "changed",
     "src/tutorial/faction_skill_runtime.gd": "changed",
-    "docs/art/APPROVED_BATTLE_UI.md": "same",
-    "docs/art/BOSS_PLACEMENT_BOX.md": "same",
+    "docs/art/APPROVED_BATTLE_UI.md": "changed",
+    "docs/art/BOSS_PLACEMENT_BOX.md": "changed",
     "src/tutorial/tutorial_combat_view.gd": "changed",
     "docs/art/APPROVED_BOSS_REFINEMENT.md": "same",
     "assets/requests/approvals/campaign_boss_refinement.json": "same",
-    "docs/product/DRAGON_SKILL_IMPLEMENTATION.md": "same",
     "src/tutorial/dragon_skill_runtime.gd": "same",
-    "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md": "changed",
     "docs/product/SHU_CAMPAIGN_INTEGRATION_AUDIT.md": "same",
     "src/tutorial/thunder_skill_runtime.gd": "changed",
-    "docs/product/CELESTIAL_SKILLS.md": "changed",
     "src/tutorial/celestial_skill_runtime.gd": "changed",
-    "docs/product/THORN_SKILL_IMPLEMENTATION.md": "changed",
-    "assets/requests/approvals/thorn_nine_vfx.json": "same",
     "docs/product/WEI_BLOOD_BATTLE_DRAFT.md": "changed",
-    "assets/requests/approvals/blood_nine_vfx.json": "same",
-    "docs/product/WU_WAVE_SKILL_DRAFT.md": "changed",
     "docs/product/REMAINING_WORK.md": "changed",
     "docs/art/HOME_AND_NAVIGATION_UI.md": "changed",
     "src/meta/campaign_hub.gd": "changed",
     "src/meta/meta_shell.gd": "changed",
     "docs/product/EARLY_GAME_ONBOARDING.md": "unpublished",
-    "src/meta/advisor_guide.gd": "same",
+    "src/meta/advisor_guide.gd": "changed",
     "src/meta/settings_dialog.gd": "changed",
     "src/meta/player_settings.gd": "changed",
     "src/meta/card_shop.gd": "changed",
@@ -273,16 +266,16 @@
     "src/meta/general_management.gd": "changed",
     "docs/product/CARD_DUPLICATE_ECONOMY_IMPLEMENTATION.md": "changed",
     "docs/product/CARD_INSTANCE_COMPARISON_IMPLEMENTATION.md": "same",
-    "src/meta/ruler_growth_policy.gd": "same",
+    "src/meta/ruler_growth_policy.gd": "changed",
     "src/meta/mailbox_screen.gd": "changed",
-    "docs/product/TERRITORY_MAP_INTERACTIONS.md": "same",
-    "docs/product/TERRITORY_ROADS_AND_EXPANSION.md": "same",
+    "docs/product/TERRITORY_MAP_INTERACTIONS.md": "changed",
+    "docs/product/TERRITORY_ROADS_AND_EXPANSION.md": "changed",
     "src/territory/presentation/territory_view.gd": "changed",
     "docs/product/TERRITORY_SUPPLY_LOOP.md": "unpublished",
     "src/territory/application/territory_commands.gd": "changed",
     "src/territory/domain/territory_model.gd": "changed",
     "data/territory/city_policy.json": "changed",
-    "docs/product/TERRITORY_DAILY_QUESTS.md": "same",
+    "docs/product/TERRITORY_DAILY_QUESTS.md": "changed",
     "docs/product/EVENT_SUPPLY_IMPLEMENTATION.md": "unpublished",
     "src/meta/event_supply_settlement.gd": "unpublished",
     "src/board/event_supplies.gd": "same",
@@ -301,17 +294,14 @@
     "tests/godot/test_combat_integration.gd": "unpublished",
     "tests/godot/test_combat_integration_view.gd": "unpublished",
     "tests/godot/test_auto_combat_lifecycle.gd": "unpublished",
-    "docs/product/SKILL_BALANCE_REVIEW.md": "same",
-    "docs/product/IRON_WALL_SKILL_IMPLEMENTATION.md": "changed",
     "assets/requests/approvals/iron_wall_shield_identity.json": "same",
     "assets/requests/approvals/wu_fire_cel_animation.json": "same",
     "assets/requests/approvals/wu_wave_tidal_cycle.json": "same",
-    "docs/product/WU_GALE_SKILL_IMPLEMENTATION.md": "changed",
     "assets/requests/approvals/wu_gale_nine_vfx.json": "same",
     "docs/product/SOFT_LAUNCH_ERA_PACKS.md": "changed",
-    "src/meta/recruitment/recruitment_pool_view.gd": "same",
+    "src/meta/recruitment/recruitment_pool_view.gd": "changed",
     "docs/product/META_RECRUITMENT_AUDIO.md": "changed",
-    "src/meta/recruitment/recruitment_batch.gd": "same",
+    "src/meta/recruitment/recruitment_batch.gd": "changed",
     "src/meta/meta_audio.gd": "changed",
     "tests/godot/test_meta_audio.gd": "changed"
   },
@@ -478,7 +468,8 @@
                 "server/playfab/src/operation_journal.mjs"
               ],
               "changed_sources": [
-                "docs/product/SERVER_OPERATION_STORAGE.md"
+                "docs/product/SERVER_OPERATION_STORAGE.md",
+                "server/playfab/src/operation_journal.mjs"
               ]
             },
             {
@@ -676,7 +667,7 @@
               "validation": "screen",
               "quality": "na",
               "attention": false,
-              "current": "2026-09-27 완료. 최신9계열·15인·84삼중의336사례/18,502검사·581복원이 통과했습니다. 실제 혼합 GPU86검사,정지·취소·승패·정확한 소수 저장·오디오 해제를 검증하고 구버전 설명/대기를 정리했습니다.",
+              "current": "2026-09-27 완료. 공용 전투 계약·15인·84삼중의336사례/18,502검사·581복원이 통과했습니다. 실제 혼합 GPU86검사,정지·취소·승패·정확한 소수 저장·오디오 해제를 검증하고 구버전 설명/대기를 정리했습니다.",
               "next": "기능 완료. 계열 최종 밸런스·미승인 SD·최신 실기기와 실서버 부하는 별도 항목입니다.",
               "sources": [
                 "docs/product/COMBAT_LIFECYCLE.md",
@@ -688,6 +679,7 @@
                 "tests/godot/test_auto_combat_lifecycle.gd"
               ],
               "changed_sources": [
+                "docs/product/CAMPAIGN_ATTACK_ROTATION_IMPLEMENTATION.md",
                 "src/campaign/formation_run.gd",
                 "src/tutorial/faction_skill_runtime.gd"
               ]
@@ -707,6 +699,8 @@
                 "src/tutorial/tutorial_combat_view.gd"
               ],
               "changed_sources": [
+                "docs/art/APPROVED_BATTLE_UI.md",
+                "docs/art/BOSS_PLACEMENT_BOX.md",
                 "src/tutorial/tutorial_combat_view.gd"
               ]
             },
@@ -727,198 +721,6 @@
               "changed_sources": [
                 "docs/product/CAMPAIGN_FULL_IMPLEMENTATION.md"
               ]
-            }
-          ]
-        },
-        {
-          "name": "촉 · 적용 계열",
-          "items": [
-            {
-              "id": "dragon",
-              "title": "용술9종",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "판정·성장·설명과 승인된 셀 애니메이션을 본편에서 사용합니다.",
-              "next": "최신 전장/성장 구간의 단독·혼합 성능을 확인합니다.",
-              "sources": [
-                "docs/product/DRAGON_SKILL_IMPLEMENTATION.md",
-                "src/tutorial/dragon_skill_runtime.gd"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "thunder",
-              "title": "벼락9종",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "본편 판정과 표현이 연결된 촉 계열입니다. 혈전으로 바뀌는 구 위나라 lightning과 다릅니다.",
-              "next": "장수별 설명 수치와 후반 성장 효율을 확인합니다.",
-              "sources": [
-                "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-                "docs/product/SHU_CAMPAIGN_INTEGRATION_AUDIT.md",
-                "src/tutorial/thunder_skill_runtime.gd"
-              ],
-              "changed_sources": [
-                "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-                "src/tutorial/thunder_skill_runtime.gd"
-              ]
-            },
-            {
-              "id": "celestial",
-              "title": "천체9종 · 공용 주사위",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "위성·주사위·효과 유지·대성공 표현까지 승인된 본편 경로가 있습니다.",
-              "next": "다인 진형에서 효과 읽힘과 전투 시간을 확인합니다.",
-              "sources": [
-                "docs/product/CELESTIAL_SKILLS.md",
-                "docs/product/DICE_PRESENTATION.md",
-                "src/tutorial/celestial_skill_runtime.gd"
-              ],
-              "changed_sources": [
-                "docs/product/CELESTIAL_SKILLS.md",
-                "docs/product/DICE_PRESENTATION.md",
-                "src/tutorial/celestial_skill_runtime.gd"
-              ]
-            }
-          ]
-        },
-        {
-          "name": "위 · 재설계/이관",
-          "items": [
-            {
-              "id": "thorn-rules",
-              "title": "가시 · 새 전투 판정",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "na",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 최신 가시9종의 중첩·반응·출혈과 카드/저장/실제 재연산 연결을 마쳤습니다. 가시59개 원본 저장과 현재 지문 경계를 검증했습니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "docs/product/THORN_SKILL_IMPLEMENTATION.md"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "thorn-vfx",
-              "title": "가시 · 승인9종 연출",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 승인 가시9종을 본편의 실제 발동·표적 사건에 연결했습니다. 승인 원화/모션을 보존하며 미연결6종 표기는 제작 당시 이력입니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "assets/requests/approvals/thorn_nine_vfx.json"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "blood-rules",
-              "title": "혈전 · 피해/흡혈 판정",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "na",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 혈전9종의 피해·흡혈·비용과 카드/투자/저장 이관을 마쳤습니다. 원본 행동과 파생 공격을 구분하며 새 규칙은 새 발급 원정에 고정합니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "docs/product/WEI_BLOOD_BATTLE_DRAFT.md"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "blood-vfx",
-              "title": "혈전 · 승인9종 연출",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 승인 혈전9종의 연출을 본편의 실제 피해·회복 사건에 연결했습니다. 검수 사건만 재생하던 단계는 끝났으며 승인 원본은 보존합니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "assets/requests/approvals/blood_nine_vfx.json"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "iron-wall",
-              "title": "철벽 · 순욱/조인 재설계",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 최신 철벽9종·순욱 신화/조인 전설·카드/저장 연결을 마쳤습니다. 보호막 공급/흡수/반격과 임시 공격 강화의 중복 증폭을 검증했습니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "docs/product/IRON_WALL_SKILL_IMPLEMENTATION.md",
-                "assets/requests/approvals/iron_wall_shield_identity.json"
-              ],
-              "changed_sources": []
-            }
-          ]
-        },
-        {
-          "name": "오 · 적용과 재검토",
-          "items": [
-            {
-              "id": "fire",
-              "title": "화공9종 · 연쇄화재",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 화공9종 판정·성장과 승인된90포즈 연출이 본편에 연결됐습니다. 9/23 사용자 시각 승인을 반영했으며 승인 대기 표기는 이전 상태입니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "assets/requests/approvals/wu_fire_cel_animation.json"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "wave",
-              "title": "파도 · 고유 메커니즘",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 왕복 파도9종의 출항·귀환 보상과 카드/저장 연결을 마쳤습니다. 조합 실측에 따라 출항과 임시 강화 합성을 조정했고 승인 물말·고래 원화/모션은 유지합니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "docs/product/WU_WAVE_SKILL_DRAFT.md",
-                "assets/requests/approvals/wu_wave_tidal_cycle.json"
-              ],
-              "changed_sources": []
-            },
-            {
-              "id": "wind",
-              "title": "질풍9종 · 후속 완성도",
-              "implementation": "integrated",
-              "validation": "screen",
-              "quality": "approved",
-              "attention": false,
-              "current": "2026-09-29 현황 정정. 질풍9종의 회피·역습·지원과 카드/저장 연결을 마쳤습니다. 손책 승인 SD와 실제 전투420검사, 기존 투자/편성 보존을 확인했습니다.",
-              "next": "기능 연결과 M1~M4는 완료. 장간 난이도·경제의 전체 곡선은 별도이며 최신 실기기/운영 검수는 사용자 요청으로 보류합니다.",
-              "sources": [
-                "docs/product/SKILL_BALANCE_REVIEW.md",
-                "docs/product/WU_GALE_SKILL_IMPLEMENTATION.md",
-                "assets/requests/approvals/wu_gale_nine_vfx.json"
-              ],
-              "changed_sources": []
             }
           ]
         }
@@ -967,7 +769,8 @@
                 "src/meta/advisor_guide.gd"
               ],
               "changed_sources": [
-                "docs/product/EARLY_GAME_ONBOARDING.md"
+                "docs/product/EARLY_GAME_ONBOARDING.md",
+                "src/meta/advisor_guide.gd"
               ]
             },
             {
@@ -1029,7 +832,8 @@
               ],
               "changed_sources": [
                 "docs/product/SOFT_LAUNCH_ERA_PACKS.md",
-                "src/meta/card_shop.gd"
+                "src/meta/card_shop.gd",
+                "src/meta/recruitment/recruitment_pool_view.gd"
               ]
             },
             {
@@ -1050,7 +854,8 @@
               "changed_sources": [
                 "docs/product/META_RECRUITMENT_AUDIO.md",
                 "docs/product/SOFT_LAUNCH_CARD_IMPLEMENTATION.md",
-                "src/meta/recruitment/recruitment_presentation.gd"
+                "src/meta/recruitment/recruitment_presentation.gd",
+                "src/meta/recruitment/recruitment_batch.gd"
               ]
             },
             {
@@ -1087,7 +892,8 @@
                 "src/meta/ruler_growth_policy.gd"
               ],
               "changed_sources": [
-                "docs/product/CARD_DUPLICATE_ECONOMY_IMPLEMENTATION.md"
+                "docs/product/CARD_DUPLICATE_ECONOMY_IMPLEMENTATION.md",
+                "src/meta/ruler_growth_policy.gd"
               ]
             },
             {
@@ -1136,6 +942,8 @@
                 "src/territory/presentation/territory_view.gd"
               ],
               "changed_sources": [
+                "docs/product/TERRITORY_MAP_INTERACTIONS.md",
+                "docs/product/TERRITORY_ROADS_AND_EXPANSION.md",
                 "src/territory/presentation/territory_view.gd"
               ]
             },
@@ -1191,7 +999,8 @@
                 "docs/product/TERRITORY_DAILY_QUESTS.md"
               ],
               "changed_sources": [
-                "docs/product/TERRITORY_SUPPLY_LOOP.md"
+                "docs/product/TERRITORY_SUPPLY_LOOP.md",
+                "docs/product/TERRITORY_DAILY_QUESTS.md"
               ]
             },
             {
@@ -1256,7 +1065,8 @@
                 "docs/product/CAMPAIGN_ATTACK_ROTATION_IMPLEMENTATION.md"
               ],
               "changed_sources": [
-                "docs/product/REMAINING_WORK.md"
+                "docs/product/REMAINING_WORK.md",
+                "docs/product/CAMPAIGN_ATTACK_ROTATION_IMPLEMENTATION.md"
               ]
             },
             {
@@ -1382,18 +1192,11 @@
     "src/tutorial/tutorial_combat_view.gd": "c870c066fd4ece7273f68d3217fbad7740d9b27405b257d455008560d4708d54",
     "docs/art/APPROVED_BOSS_REFINEMENT.md": "5313ce2f12a58397d0d3dbd186ddc28d14ca61869091bb25f54c1e364cf63600",
     "assets/requests/approvals/campaign_boss_refinement.json": "9c5a876e1ed79bcfb143db98fbabf2d5bd4dd2d72dfcf71681e4ae65d44edd82",
-    "docs/product/DRAGON_SKILL_IMPLEMENTATION.md": "26bfece8e44ade07c4ce47bddf498a9dab862c057e8850aae528db6b35592574",
     "src/tutorial/dragon_skill_runtime.gd": "68e0d31df19a3405f78d5d565de0d8bbcc8212c6d1a0fe8bc782eb4c7087b136",
-    "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md": "6aea732fb76e6bf9d719722191d1b659a9e2b6cebcab26aa6d8a7b7850e7a1db",
     "docs/product/SHU_CAMPAIGN_INTEGRATION_AUDIT.md": "95a4e306464a382588b5a936dd7f2b9704dc20234db98e1235bfd598d3e03462",
     "src/tutorial/thunder_skill_runtime.gd": "1492302bfe5c21c1c336a7409cd97fd7783920fa66f09b0d70396a1eb781b328",
-    "docs/product/CELESTIAL_SKILLS.md": "1381d5824ce6c4a1bc1dbe3f739ac5e6f2c61b9a721d52ecb76ae95003399108",
     "src/tutorial/celestial_skill_runtime.gd": "336a04702207d41b6a2eef627653c4a3bd32166be9b4a650d4ec54538ee82430",
-    "docs/product/THORN_SKILL_IMPLEMENTATION.md": "e8fc7ecf61154d4b360d882feec1d837645755c56ed400b4e7e1b318c9bd6e04",
-    "assets/requests/approvals/thorn_nine_vfx.json": "733f2b7544653f72d3752585482490040a4ad02af6e8711e7416b5675166c481",
     "docs/product/WEI_BLOOD_BATTLE_DRAFT.md": "631b9d5496081149a51874b5b58cebdca8a6caedb30649b8ac0045942a308867",
-    "assets/requests/approvals/blood_nine_vfx.json": "e7926a25c856615dcab3887c27214527677ba7a039aceed7b0b153b44611119f",
-    "docs/product/WU_WAVE_SKILL_DRAFT.md": "652d0cd9300f4806310666bfe3fdcdf41ba46f59b5e03581fee77c9fa6863781",
     "docs/product/REMAINING_WORK.md": "6570a2bd342939f5ed6efb06b399e43a61d8ee96514474bfaf5e7e401a2dbbd8",
     "docs/art/HOME_AND_NAVIGATION_UI.md": "d817a7999092f0dfa61cfa771b6c8fb7da4c75394efafb177f443cb5774006bf",
     "src/meta/campaign_hub.gd": "92ec590fd61aff9d8a4797943d4c40860b2d080539915d5126387f1662e5a1d9",
@@ -1437,12 +1240,9 @@
     "tests/godot/test_combat_integration.gd": "dd6042b112fec404a072527fea48c8b7591de06ca5b0284c300d0cd5f6d90ae5",
     "tests/godot/test_combat_integration_view.gd": "6451387b0675ec0b4f5bded9c152ceb8b218c1efca0c7b1e60b23915af3d5772",
     "tests/godot/test_auto_combat_lifecycle.gd": "f2fc09d92c3630371399e2c1b042b551b8eecc56ca05752ddbf0bc286008e4d0",
-    "docs/product/SKILL_BALANCE_REVIEW.md": "05c87b40db64e6f64f6de82adca4496813d68650823d535a11cf4ac18adebe0e",
-    "docs/product/IRON_WALL_SKILL_IMPLEMENTATION.md": "79e8dbc66ada8233d3af2ea370f6b7f3011aab0496b61223d45cbd580f1d9120",
     "assets/requests/approvals/iron_wall_shield_identity.json": "b8ea19621ef84dfc79cd1c34e3ed768e87a2cd6c0ae3f5f55da033acf369a977",
     "assets/requests/approvals/wu_fire_cel_animation.json": "17ea51d68c815bc7d4c1de90471772fb018bae9dfd4451b9bc778b31fbb8c3ab",
     "assets/requests/approvals/wu_wave_tidal_cycle.json": "7b7077dc61d79a757a2cbbab434aecd870fd4b72d96be27b13f907d472d8ab49",
-    "docs/product/WU_GALE_SKILL_IMPLEMENTATION.md": "94c569b36ece088b59c90d9c04038e83fb341a99a72cd710bd6e13d1c63f8435",
     "assets/requests/approvals/wu_gale_nine_vfx.json": "20e60fbeab4497ca6f6a1d00cab89345d0bf02797320ba6f4c96ddd911a39421",
     "docs/product/SOFT_LAUNCH_ERA_PACKS.md": "d9657c52b180dd368b14f6064f78285c345a64785b63dcb5037f8fe5a5052ba3",
     "src/meta/recruitment/recruitment_pool_view.gd": "501e8e3cdb33b3a09408c770d3e5b1583f2d15f6420aaaa1d7267120f5fbd951",
@@ -1487,7 +1287,7 @@
                 "item": "battle-core",
                 "scope": "required",
                 "status": "done",
-                "criterion": "최신9계열의 다중 적·상태·행동 상성 연결과 정지·취소·복원·종료를 검증하고,구버전 정리를 마친다."
+                "criterion": "공용 전투 계약의 다중 적·상태·행동 상성 연결과 정지·취소·복원·종료를 검증하고,구버전 정리를 마친다."
               },
               {
                 "item": "battle-ui",
@@ -1500,96 +1300,6 @@
                 "scope": "required",
                 "status": "done",
                 "criterion": "30전장 배경과28보스의 승인 외형·모션을 본편에 연결한다."
-              }
-            ]
-          },
-          {
-            "id": "skills",
-            "title": "스킬",
-            "children": [
-              {
-                "id": "shu",
-                "title": "촉",
-                "children": [
-                  {
-                    "item": "dragon",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "용술9종의 판정·성장·설명·승인 연출과 재연산을 연결한다."
-                  },
-                  {
-                    "item": "thunder",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "벼락9종의 판정·성장·설명과 승인 연출을 연결한다."
-                  },
-                  {
-                    "item": "celestial",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "천체9종의 위성·주사위·유지 효과·승인 연출을 연결한다."
-                  }
-                ]
-              },
-              {
-                "id": "wei",
-                "title": "위",
-                "children": [
-                  {
-                    "item": "thorn-rules",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "최신 가시 판정9종과 카드·저장·서버 재연산을 이관한다."
-                  },
-                  {
-                    "item": "thorn-vfx",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "승인 가시9종이 본편의 실제 발동 사건으로 재생된다."
-                  },
-                  {
-                    "item": "blood-rules",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "위나라 혈전9종의 피해·흡혈·비용과 기존 투자 보존을 구현한다."
-                  },
-                  {
-                    "item": "blood-vfx",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "승인 혈전9종 연출을 실제 피해·회복 사건에 연결한다."
-                  },
-                  {
-                    "item": "iron-wall",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "최신 철벽9종·순욱/조인 위계·카드·저장 이관을 검증한다."
-                  }
-                ]
-              },
-              {
-                "id": "wu",
-                "title": "오",
-                "children": [
-                  {
-                    "item": "fire",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "최신 화공9종의 판정·승인 연출·성장 연결을 확인한다."
-                  },
-                  {
-                    "item": "wave",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "최신 왕복 파도9종의 판정·승인 연출·카드·저장을 연결한다."
-                  },
-                  {
-                    "item": "wind",
-                    "scope": "required",
-                    "status": "done",
-                    "criterion": "최신 질풍9종의 판정·승인 연출·카드·저장을 연결한다."
-                  }
-                ]
               }
             ]
           },
@@ -1835,7 +1545,7 @@
                 "item": "economy",
                 "scope": "required",
                 "status": "remaining",
-                "criterion": "최신9계열·모집·성장·영지·이벤트의 첫날/3일/7일 수급과 실제 플레이를 검증한다."
+                "criterion": "공용 전투 계약·모집·성장·영지·이벤트의 첫날/3일/7일 수급과 실제 플레이를 검증한다."
               }
             ]
           },
@@ -1873,6 +1583,6 @@
       }
     ]
   },
-  "changed_items": 36,
-  "snapshot_id": "8bdd169e8ff1"
+  "changed_items": 34,
+  "snapshot_id": "80494eef9e3a"
 }

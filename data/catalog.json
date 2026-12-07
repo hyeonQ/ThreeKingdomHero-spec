@@ -62,120 +62,11 @@
     {
       "id": "skills-overview",
       "category": "combat",
-      "title": "9개 스킬 계열 개요",
+      "title": "장수48명 개별 전법",
       "path": "docs/product/spec/skills/README.md",
       "status": "카테고리 개요",
       "tone": "approved",
-      "summary": "위·촉·오 9계열과 계열별 9개 장수 스킬을 찾는 입구"
-    },
-    {
-      "id": "skill-thorn",
-      "category": "combat",
-      "title": "위 · 가시",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "위 · 가시",
-      "anchor": "3-위--가시",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "적 공격 이후 반응하는 가시 계열 9개 스킬"
-    },
-    {
-      "id": "skill-lightning",
-      "category": "combat",
-      "title": "교체 전 계약 · 구 위나라 lightning",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "혈전 교체 전 기존 계약 · 구 위나라 lightning",
-      "anchor": "4-위--벼락",
-      "status": "기존 발급 보존",
-      "tone": "review",
-      "review": true,
-      "summary": "혈전 이관 전 기존 판정의 보존 범위. 현재 제품 계열명과 구분"
-    },
-    {
-      "id": "skill-iron-wall",
-      "category": "combat",
-      "title": "위 · 철벽",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "위 · 철벽",
-      "anchor": "5-위--철벽",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "적 공격 이전에 방어를 구성하는 철벽 계열 9개 스킬"
-    },
-    {
-      "id": "skill-thunder",
-      "category": "combat",
-      "title": "촉 · 벼락",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "촉 · 벼락",
-      "anchor": "6-촉--벼락",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "군주 공격 이후 연쇄되는 촉나라 벼락 계열 9개 스킬"
-    },
-    {
-      "id": "skill-dragon",
-      "category": "combat",
-      "title": "촉 · 용술",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "촉 · 용술",
-      "anchor": "7-촉--용술",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "용의 형상과 군주 행동을 연결하는 용술 계열 9개 스킬"
-    },
-    {
-      "id": "skill-celestial",
-      "category": "combat",
-      "title": "촉 · 천체",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "촉 · 천체",
-      "anchor": "8-촉--천체",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "태양과 세 위성을 운용하는 천체 계열 9개 스킬"
-    },
-    {
-      "id": "skill-fire",
-      "category": "combat",
-      "title": "오 · 화공",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "오 · 화공",
-      "anchor": "9-오--화공",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "화상과 연소를 누적하는 화공 계열 9개 스킬"
-    },
-    {
-      "id": "skill-wave",
-      "category": "combat",
-      "title": "오 · 파도",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "오 · 파도",
-      "anchor": "10-오--파도",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "군주 공격과 파형 효과를 연결하는 파도 계열 9개 스킬"
-    },
-    {
-      "id": "skill-gale",
-      "category": "combat",
-      "title": "오 · 질풍",
-      "path": "docs/product/FACTION_ATTRIBUTE_SKILL_TREES.md",
-      "section": "오 · 질풍",
-      "anchor": "11-오--질풍",
-      "status": "제품 확정",
-      "tone": "approved",
-      "summary": "적 공격 이전에 바람 효과를 만드는 질풍 계열 9개 스킬"
-    },
-    {
-      "id": "celestial",
-      "category": "combat",
-      "title": "천체 계열",
-      "path": "docs/product/CELESTIAL_SKILLS.md",
-      "status": "적용 중",
-      "tone": "active",
-      "summary": "태양·공격·수호·파편 위성의 현재 적용 계약"
+      "summary": "성장36명과 전투 유틸12명의 현재 설계와 단계별 효과"
     },
     {
       "id": "dice",
@@ -193,7 +84,7 @@
       "path": "docs/product/COMBAT_LIFECYCLE.md",
       "status": "구현·검증 완료",
       "tone": "active",
-      "summary": "최신9계열 혼합·개체 상태·정지/취소·정확한 저장·종료 자원 검증"
+      "summary": "공용 자동 전투·다중 적·상태의 실행 수명 계약; 장수 전법은 현재48명 설계 참고"
     },
     {
       "id": "campaign-overview",
@@ -349,6 +240,42 @@
       "tone": "review",
       "summary": "아직 확정 명단이 아닌 생활 도시 건물 확장안",
       "review": true
+    },
+    {
+      "id": "individual-design",
+      "category": "combat",
+      "title": "장수별 전법 공통 규칙",
+      "path": "docs/product/GENERAL_SKILL_DESIGN.md",
+      "status": "현재 설계",
+      "tone": "active",
+      "summary": "편성·성장·지급·판정의 공통 규칙"
+    },
+    {
+      "id": "individual-roster",
+      "category": "combat",
+      "title": "장수48명 명단",
+      "path": "docs/product/GENERAL_SKILL_ROSTER.md",
+      "status": "현재 설계",
+      "tone": "active",
+      "summary": "성장36명·유틸12명과 출시 범위"
+    },
+    {
+      "id": "individual-progression",
+      "category": "combat",
+      "title": "장수별 성장 효과",
+      "path": "docs/product/GENERAL_SKILL_PROGRESSION.md",
+      "status": "현재 설계",
+      "tone": "active",
+      "summary": "1~5성·각성과 단회 유틸 효과"
+    },
+    {
+      "id": "individual-visuals",
+      "category": "combat",
+      "title": "현재 장수SD와 신수 효과",
+      "path": "docs/art/GENERAL_SKILL_VISUALS.md",
+      "status": "현재 설계",
+      "tone": "active",
+      "summary": "현재48명SD·구현9명·활성 생성 입력"
     }
   ]
 }

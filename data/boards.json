@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-05T16:04:45.197250+00:00",
+  "generated_at": "2026-12-07T06:37:13.531020+00:00",
   "scope": "현재 작업 트리 · Easy 신규 로컬 원정 규칙. 기발급 원정/온라인 공개 상태와 구분. 미생성 지도는 등록 수치만 표시.",
   "items": {
     "meta_coins": "동전",
@@ -1811,6 +1811,11 @@
           0,
           0
         ],
+        "training_grants": [
+          32,
+          48,
+          64
+        ],
         "chapter_start": false
       },
       "balance_samples": null,
@@ -2114,7 +2119,8 @@
         "stat_scale": {
           "hp": 2.0,
           "attack_offset": 10
-        }
+        },
+        "formation_specials": "phase_heavy_strike"
       },
       "ruler": {
         "id": "liu_bei",
@@ -2612,6 +2618,11 @@
           0,
           0,
           0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -3146,6 +3157,11 @@
           0,
           0,
           0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -3733,6 +3749,11 @@
           0,
           0,
           0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -4336,9 +4357,14 @@
         "first_clear_affordable_upgrades": 11,
         "extra_merit": 175,
         "training_cycles": [
-          11,
-          8,
-          6
+          6,
+          4,
+          3
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -4378,9 +4404,619 @@
       }
     },
     {
-      "id": "chapter_three_wancheng",
+      "id": "chapter_three_jiangdong",
       "number": 6,
-      "title": "3-2 완성",
+      "title": "3-2 강동 진출",
+      "chapter": "제3장",
+      "board_type": "monopoly",
+      "status": "신규 전용 지형·적·보스 연결 · Godot 화면/진행·복원·정산 검증 · 역사 사건 적용",
+      "concept": "강동의 나루마다 수비대가 길을 막습니다. 물길과 성문 사이에서 진군로를 고르세요. 곡아에서 유요의 지휘부와 맞섭니다.",
+      "objective": "강을 건너 곡아의 지휘부를 돌파하세요.",
+      "boss_tips": "동시에 등장하는 적.\n\n각 적은 별도 체력을 갖고 차례로 공격합니다. 기본 광역으로 여러 대상을 함께 공격할 수 있습니다.",
+      "combat_concept": "다수 적 · 화공 광역",
+      "chapter_final": false,
+      "new_map_ready": true,
+      "encounters": [
+        {
+          "id": "jiangdong_soldier",
+          "name": "강동 수비병",
+          "boss": false,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "jiangdong_soldier_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 27,
+                  "attack": 8,
+                  "defense": 0
+                },
+                {
+                  "id": "jiangdong_soldier",
+                  "name": "강동 수비병",
+                  "hp": 27,
+                  "attack": 8,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 54,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 54,
+          "spawn_count": 2,
+          "gold": 20,
+          "xp": 100
+        },
+        {
+          "id": "jiangdong_guard",
+          "name": "곡아 호위병",
+          "boss": false,
+          "elite": false,
+          "enhanced": true,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "jiangdong_guard_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 38,
+                  "attack": 9,
+                  "defense": 0
+                },
+                {
+                  "id": "jiangdong_guard",
+                  "name": "곡아 호위병",
+                  "hp": 39,
+                  "attack": 9,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 77,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 77,
+          "spawn_count": 2,
+          "gold": 32,
+          "xp": 100
+        },
+        {
+          "id": "jiangdong_captain",
+          "name": "나루 수비대장",
+          "boss": false,
+          "elite": true,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "jiangdong_captain_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 50,
+                  "attack": 11,
+                  "defense": 0
+                },
+                {
+                  "id": "jiangdong_captain",
+                  "name": "나루 수비대장",
+                  "hp": 51,
+                  "attack": 11,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 101,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 101,
+          "spawn_count": 2,
+          "gold": 45,
+          "xp": 100
+        },
+        {
+          "id": "liu_yao",
+          "name": "유요",
+          "boss": true,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "liu_yao_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 123,
+                  "attack": 13,
+                  "defense": 0
+                },
+                {
+                  "id": "liu_yao",
+                  "name": "유요",
+                  "hp": 121,
+                  "attack": 13,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 244,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            },
+            {
+              "name": "유요의 결전",
+              "actors": [
+                {
+                  "id": "liu_yao_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 138,
+                  "attack": 15,
+                  "defense": 0
+                },
+                {
+                  "id": "liu_yao",
+                  "name": "유요",
+                  "hp": 136,
+                  "attack": 15,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 274,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 518,
+          "spawn_count": 4,
+          "gold": 100,
+          "xp": 0
+        }
+      ],
+      "boss_hp": 518,
+      "boss_delta": {
+        "amount": 18,
+        "percent": 3.6,
+        "previous": 500
+      },
+      "grants": {
+        "meta_coins": 975,
+        "territory_merit": 235,
+        "premium_gems": 48,
+        "territory_material": 55,
+        "recruit_ticket": 1
+      },
+      "rewards": [
+        {
+          "id": "meta_coins",
+          "name": "동전",
+          "amount": 975,
+          "delta": {
+            "amount": 75,
+            "percent": 8.33,
+            "previous": 900
+          }
+        },
+        {
+          "id": "territory_merit",
+          "name": "치적",
+          "amount": 235,
+          "delta": {
+            "amount": 15,
+            "percent": 6.82,
+            "previous": 220
+          }
+        },
+        {
+          "id": "premium_gems",
+          "name": "보석",
+          "amount": 48,
+          "delta": {
+            "amount": 3,
+            "percent": 6.67,
+            "previous": 45
+          }
+        },
+        {
+          "id": "territory_material",
+          "name": "영지 자재",
+          "amount": 55,
+          "delta": {
+            "amount": 5,
+            "percent": 10.0,
+            "previous": 50
+          }
+        },
+        {
+          "id": "recruit_ticket",
+          "name": "일반 등용패",
+          "amount": 1,
+          "delta": {
+            "amount": 0,
+            "percent": 0.0,
+            "previous": 1
+          }
+        }
+      ],
+      "content_path": "data/tutorial/attack_rotation/chapter_three_jiangdong.json",
+      "board_path": "data/boards/chapter_three_jiangdong.json",
+      "difficulty": {
+        "hp": 1.507353,
+        "attack": 1.18,
+        "boss_hp": 1.838235,
+        "boss_attack": 1.15,
+        "tutorial_safety": false,
+        "stat_scale": {
+          "hp": 1.6,
+          "attack_offset": 10
+        }
+      },
+      "ruler": {
+        "id": "liu_bei",
+        "display_name": "유비",
+        "max_hp": 48,
+        "attack": 4,
+        "starting_gold": 60,
+        "starting_level": 1,
+        "max_level": 16,
+        "max_owned_generals": 15,
+        "starting_experience": 0,
+        "experience_to_next_level": 100
+      },
+      "events": [
+        {
+          "id": "jiangdong_camp",
+          "type": "start_rest",
+          "title": "강동 진출 야영지",
+          "description": "전열을 정비하고 다음 진군을 준비합니다.",
+          "default_option_id": "rest_recover",
+          "options": [
+            {
+              "id": "rest_recover",
+              "label": "부상병을 치료한다",
+              "description": "체력을 20 회복합니다.",
+              "cost": 0,
+              "tone": "heal",
+              "effect": {
+                "heal": 20
+              }
+            },
+            {
+              "id": "train_general",
+              "label": "장수를 훈련한다",
+              "description": "보유 장수의 원정 레벨을 1 올립니다. 최대 3레벨.",
+              "cost": 0,
+              "tone": "power",
+              "effect": {
+                "open_upgrade": true
+              }
+            },
+            {
+              "id": "leave_rest",
+              "label": "바로 진군한다",
+              "description": "아무 효과 없이 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {}
+            }
+          ]
+        },
+        {
+          "id": "jiangdong_market",
+          "type": "shop",
+          "title": "강동 진출 보급대",
+          "description": "원정에서 모은 금으로 회복과 전력을 보충합니다.",
+          "default_option_id": "leave_shop",
+          "options": [
+            {
+              "id": "buy_medicine",
+              "label": "약재 구매",
+              "description": "체력을 20 회복합니다.",
+              "cost": 20,
+              "tone": "heal",
+              "effect": {
+                "heal": 20
+              }
+            },
+            {
+              "id": "buy_field_rations",
+              "label": "군량 보강",
+              "description": "최대 체력과 현재 체력이 3 증가합니다.",
+              "cost": 35,
+              "tone": "heal",
+              "effect": {
+                "max_hp": 3
+              }
+            },
+            {
+              "id": "sharpen_blades",
+              "label": "무기 연마",
+              "description": "이번 원정에서 유비의 공격력이 1 증가합니다.",
+              "cost": 55,
+              "tone": "power",
+              "effect": {
+                "attack": 1
+              }
+            },
+            {
+              "id": "reinforce_armor",
+              "label": "갑옷 보강",
+              "description": "이번 원정에서 유비의 방어력이 1 증가합니다.",
+              "cost": 45,
+              "tone": "safe",
+              "effect": {
+                "defense": 1
+              }
+            },
+            {
+              "id": "hire_wandering_general",
+              "label": "장수 고용",
+              "description": "이번에 정해진 한 등급의 장수 3명 중 한 명을 고용합니다.",
+              "cost": 70,
+              "tone": "power",
+              "effect": {
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "leave_shop",
+              "label": "나가기",
+              "description": "구매를 마치고 남은 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "leave_shop": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "jiangdong_rescue",
+          "type": "unknown",
+          "title": "성문 앞 의병",
+          "description": "강동 진출의 진군로에 아군이 고립됐습니다.\n위험을 감수해 합류시키거나 안전한 길을 열어주세요.",
+          "image_id": "trapped_officer",
+          "default_option_id": "open_escape_route",
+          "options": [
+            {
+              "id": "rescue_guard",
+              "label": "호위대를 구출한다",
+              "description": "체력8을 잃고 보유 장수 후보를 영입하거나 강화합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 8,
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "open_escape_route",
+              "label": "안전한 길로 안내한다",
+              "description": "체력을7 회복합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "heal": 7
+              }
+            }
+          ]
+        },
+        {
+          "id": "jiangdong_supplies",
+          "type": "unknown",
+          "title": "끊어진 군량길",
+          "description": "강동 진출의 보급로에서 남은 군량을 찾았습니다.\n당장 쓸 자금과 다음 휴식의 보급을 고르세요.",
+          "image_id": "hidden_storehouse",
+          "default_option_id": "send_rations",
+          "options": [
+            {
+              "id": "salvage_supplies",
+              "label": "당장 쓸 물자를 챙긴다",
+              "description": "원정 금22을 얻습니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "gold": 22
+              }
+            },
+            {
+              "id": "send_rations",
+              "label": "피난 진영으로 군량을 보낸다",
+              "description": "다음 휴식의 회복량이13 증가합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "camp_supply",
+                  "amount": 13
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jiangdong_armory",
+          "type": "unknown",
+          "title": "버려진 갑주",
+          "description": "강동 진출의 무기를 직접 운반하려면 위험을 감수해야 합니다.\n당장 쓸 무장과 다음 보급대의 할인을 비교하세요.",
+          "image_id": "burned_granary",
+          "default_option_id": "mark_storehouse",
+          "options": [
+            {
+              "id": "carry_weapons",
+              "label": "무기를 직접 운반한다",
+              "description": "체력7을 잃고 이번 원정 공격력이1 증가합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 7,
+                "attack": 1
+              }
+            },
+            {
+              "id": "mark_storehouse",
+              "label": "보급 상인에게 위치를 알린다",
+              "description": "다음 상점 구매에서 금20을 할인받습니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "shop_discount",
+                  "amount": 20
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "jiangdong_scout",
+          "type": "unknown",
+          "title": "교대하는 파수병",
+          "description": "성문 교대전을 준비하는 적을 발견했습니다.\n직접 맞서 전투 보상을 얻거나 다음 적을 정찰하세요.",
+          "image_id": "night_watch",
+          "default_option_id": "read_pursuit",
+          "options": [
+            {
+              "id": "hold_pursuit",
+              "label": "수비대를 돌파한다",
+              "description": "수비대와 전투합니다. 승리하면 정상 전투 보상을 받습니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "start_encounter": "jiangdong_soldier"
+              }
+            },
+            {
+              "id": "read_pursuit",
+              "label": "추격 방향을 읽고 우회한다",
+              "description": "다음 전투의 적 일반 공격력을2 낮춥니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "scout",
+                  "amount": 2
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "growth": {
+        "total_upgrades": 14,
+        "axes": {
+          "might": 6,
+          "command": 4,
+          "guard": 4
+        },
+        "boss_hp_budget": 520,
+        "boss_pressure_scale": 0.75,
+        "stats": {
+          "attack": 16,
+          "max_hp": 72,
+          "defense": 14
+        },
+        "total_merit_cost": 1009,
+        "next_upgrade_cost": 176,
+        "prior_first_clear_merit": 900,
+        "first_clear_affordable_upgrades": 13,
+        "extra_merit": 109,
+        "training_cycles": [
+          4,
+          3,
+          2
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
+        ],
+        "chapter_start": false
+      },
+      "balance_samples": null,
+      "study_current": false,
+      "encounter_plan": {
+        "kind": "monopoly",
+        "map_id": "jiangdong_routes",
+        "cells": 59,
+        "edges": 60,
+        "rolls": 30,
+        "counts": {
+          "camp": 1,
+          "gate": 3,
+          "event": 13,
+          "shop": 1,
+          "heal": 9,
+          "battle": 20,
+          "loot": 10,
+          "recruit": 2
+        },
+        "profile": "data/boards/layouts/jiangdong_routes.json",
+        "routes": [
+          {
+            "id": "muster_bank",
+            "steps": 6,
+            "effect": {}
+          },
+          {
+            "id": "hengjiang_ford",
+            "steps": 6,
+            "effect": {}
+          },
+          {
+            "id": "dangli_bank",
+            "steps": 12,
+            "effect": {
+              "gold": 25
+            }
+          },
+          {
+            "id": "inland_ridge",
+            "steps": 6,
+            "effect": {}
+          },
+          {
+            "id": "landing_road",
+            "steps": 6,
+            "effect": {}
+          },
+          {
+            "id": "qu_a_west",
+            "steps": 12,
+            "effect": {
+              "heal": 10
+            }
+          },
+          {
+            "id": "qu_a_east",
+            "steps": 6,
+            "effect": {}
+          },
+          {
+            "id": "command_approach",
+            "steps": 6,
+            "effect": {}
+          }
+        ],
+        "note": "신규 발급 전용 분기 지도. 최대30회 이동 뒤 최종보스, 장판은 출구 도착 시 조기 결전. 10회 이후 첫 관문/진영에서 중간보스. 진영/상점 통과 정지 뒤 남은 눈을 잇고, 통행료·물때·동풍·호송·투자 만기와 일회 완주 효과를 실제 원정에 적용. 경로 선택/보급에 따라 착지 수가 달라 균등 순환판 밀도를 대입하지 않음. 기발급 순환판은 원래 지도 유지."
+      }
+    },
+    {
+      "id": "chapter_three_wancheng",
+      "number": 7,
+      "title": "3-3 완성",
       "chapter": "제3장",
       "board_type": "slay",
       "status": "성곽/시가지 지도 사용자 승인 · 시작 카메라 적용",
@@ -4526,9 +5162,9 @@
       ],
       "boss_hp": 540,
       "boss_delta": {
-        "amount": 40,
-        "percent": 8.0,
-        "previous": 500
+        "amount": 22,
+        "percent": 4.25,
+        "previous": 518
       },
       "grants": {
         "meta_coins": 1050,
@@ -4543,9 +5179,9 @@
           "name": "동전",
           "amount": 1050,
           "delta": {
-            "amount": 150,
-            "percent": 16.67,
-            "previous": 900
+            "amount": 75,
+            "percent": 7.69,
+            "previous": 975
           }
         },
         {
@@ -4553,9 +5189,9 @@
           "name": "치적",
           "amount": 250,
           "delta": {
-            "amount": 30,
-            "percent": 13.64,
-            "previous": 220
+            "amount": 15,
+            "percent": 6.38,
+            "previous": 235
           }
         },
         {
@@ -4563,9 +5199,9 @@
           "name": "보석",
           "amount": 50,
           "delta": {
-            "amount": 5,
-            "percent": 11.11,
-            "previous": 45
+            "amount": 2,
+            "percent": 4.17,
+            "previous": 48
           }
         },
         {
@@ -4573,9 +5209,9 @@
           "name": "영지 자재",
           "amount": 60,
           "delta": {
-            "amount": 10,
-            "percent": 20.0,
-            "previous": 50
+            "amount": 5,
+            "percent": 9.09,
+            "previous": 55
           }
         },
         {
@@ -4869,13 +5505,18 @@
         },
         "total_merit_cost": 1009,
         "next_upgrade_cost": 176,
-        "prior_first_clear_merit": 900,
-        "first_clear_affordable_upgrades": 13,
-        "extra_merit": 109,
+        "prior_first_clear_merit": 1135,
+        "first_clear_affordable_upgrades": 14,
+        "extra_merit": 0,
         "training_cycles": [
-          7,
-          5,
-          4
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -4972,8 +5613,8 @@
     },
     {
       "id": "chapter_three_shouchun",
-      "number": 7,
-      "title": "3-3 수춘",
+      "number": 8,
+      "title": "3-4 수춘",
       "chapter": "제3장",
       "board_type": "monopoly",
       "status": "전용 지도 · 신규 발급/복원·사건/전투/정산 연결 · 기발급 순환판 보존",
@@ -5462,13 +6103,18 @@
         },
         "total_merit_cost": 1185,
         "next_upgrade_cost": 200,
-        "prior_first_clear_merit": 1150,
-        "first_clear_affordable_upgrades": 14,
-        "extra_merit": 35,
+        "prior_first_clear_merit": 1385,
+        "first_clear_affordable_upgrades": 16,
+        "extra_merit": 0,
         "training_cycles": [
-          3,
-          2,
-          2
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -5532,8 +6178,8 @@
     },
     {
       "id": "chapter_three_xiaopei",
-      "number": 8,
-      "title": "3-4 소패",
+      "number": 9,
+      "title": "3-5 소패",
       "chapter": "제3장",
       "board_type": "pokemon",
       "status": "두 군영/공유 훈련장 · 본편 발급·저장·사건·전투·정산 연결",
@@ -6022,13 +6668,18 @@
         },
         "total_merit_cost": 1611,
         "next_upgrade_cost": 254,
-        "prior_first_clear_merit": 1430,
-        "first_clear_affordable_upgrades": 16,
-        "extra_merit": 181,
+        "prior_first_clear_merit": 1665,
+        "first_clear_affordable_upgrades": 17,
+        "extra_merit": 0,
         "training_cycles": [
-          12,
-          8,
-          6
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -6069,8 +6720,8 @@
     },
     {
       "id": "chapter_three_xiapi",
-      "number": 9,
-      "title": "3-5 하비",
+      "number": 10,
+      "title": "3-6 하비",
       "chapter": "제3장",
       "board_type": "slay",
       "status": "범람 호수/다리/성곽 전용 지도/시작 카메라 제작 · 실제 Godot 검증 · 외형 검토",
@@ -6639,13 +7290,18 @@
         },
         "total_merit_cost": 1865,
         "next_upgrade_cost": 284,
-        "prior_first_clear_merit": 1750,
-        "first_clear_affordable_upgrades": 17,
-        "extra_merit": 115,
+        "prior_first_clear_merit": 1985,
+        "first_clear_affordable_upgrades": 18,
+        "extra_merit": 0,
         "training_cycles": [
-          8,
-          5,
-          4
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -6727,7 +7383,7 @@
     },
     {
       "id": "chapter_four_baima",
-      "number": 10,
+      "number": 11,
       "title": "4-1 백마",
       "chapter": "제4장",
       "board_type": "monopoly",
@@ -7226,13 +7882,18 @@
         },
         "total_merit_cost": 2815,
         "next_upgrade_cost": 386,
-        "prior_first_clear_merit": 2200,
+        "prior_first_clear_merit": 2435,
         "first_clear_affordable_upgrades": 19,
-        "extra_merit": 615,
+        "extra_merit": 380,
         "training_cycles": [
-          39,
-          26,
-          20
+          12,
+          8,
+          6
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -7288,7 +7949,7 @@
     },
     {
       "id": "chapter_four_yanjin",
-      "number": 11,
+      "number": 12,
       "title": "4-2 연진",
       "chapter": "제4장",
       "board_type": "pokemon",
@@ -7777,13 +8438,18 @@
         },
         "total_merit_cost": 3201,
         "next_upgrade_cost": 424,
-        "prior_first_clear_merit": 2580,
-        "first_clear_affordable_upgrades": 20,
-        "extra_merit": 621,
+        "prior_first_clear_merit": 2815,
+        "first_clear_affordable_upgrades": 21,
+        "extra_merit": 386,
         "training_cycles": [
-          39,
-          26,
-          20
+          13,
+          9,
+          7
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -7824,7 +8490,7 @@
     },
     {
       "id": "chapter_four_wuchao",
-      "number": 12,
+      "number": 13,
       "title": "4-3 오소",
       "chapter": "제4장",
       "board_type": "slay",
@@ -8313,13 +8979,18 @@
         },
         "total_merit_cost": 3625,
         "next_upgrade_cost": 464,
-        "prior_first_clear_merit": 3000,
-        "first_clear_affordable_upgrades": 21,
-        "extra_merit": 625,
+        "prior_first_clear_merit": 3235,
+        "first_clear_affordable_upgrades": 22,
+        "extra_merit": 390,
         "training_cycles": [
-          40,
-          27,
-          20
+          13,
+          9,
+          7
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -8401,7 +9072,7 @@
     },
     {
       "id": "chapter_four_guandu",
-      "number": 13,
+      "number": 14,
       "title": "4-4 관도",
       "chapter": "제4장",
       "board_type": "monopoly",
@@ -8410,7 +9081,7 @@
       "objective": "함께 등장하는 적을 광역 공격으로 제압하세요.",
       "boss_tips": "동시에 등장하는 적.\n\n각 적은 별도 체력을 갖고 차례로 공격합니다. 기본 광역으로 여러 대상을 함께 공격할 수 있습니다.",
       "combat_concept": "다수 적 · 화공 광역",
-      "chapter_final": true,
+      "chapter_final": false,
       "new_map_ready": true,
       "encounters": [
         {
@@ -8971,13 +9642,18 @@
         },
         "total_merit_cost": 4089,
         "next_upgrade_cost": 506,
-        "prior_first_clear_merit": 3500,
-        "first_clear_affordable_upgrades": 22,
-        "extra_merit": 589,
+        "prior_first_clear_merit": 3735,
+        "first_clear_affordable_upgrades": 23,
+        "extra_merit": 354,
         "training_cycles": [
-          37,
-          25,
-          19
+          12,
+          8,
+          6
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -9056,8 +9732,670 @@
       }
     },
     {
+      "id": "chapter_four_bailangshan",
+      "number": 15,
+      "title": "4-5 백랑산·유성",
+      "chapter": "제4장",
+      "board_type": "slay",
+      "status": "신규 전용 지형·적·보스 연결 · Godot 화면/진행·복원·정산 검증 · 역사 사건 적용",
+      "concept": "북방의 산길과 마른 초원이 이어집니다. 우회로와 보급 거점을 골라 진군하세요. 백랑산에서 답돈의 기병대가 기다립니다.",
+      "objective": "북방 산길을 넘어 답돈의 기병대를 격파하세요.",
+      "boss_tips": "동시에 등장하는 적.\n\n각 적은 별도 체력을 갖고 차례로 공격합니다. 기본 광역으로 여러 대상을 함께 공격할 수 있습니다.",
+      "combat_concept": "다수 적 · 화공 광역",
+      "chapter_final": true,
+      "new_map_ready": true,
+      "encounters": [
+        {
+          "id": "bailangshan_soldier",
+          "name": "오환 선봉병",
+          "boss": false,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "bailangshan_soldier_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 52,
+                  "attack": 15,
+                  "defense": 0
+                },
+                {
+                  "id": "bailangshan_soldier_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 52,
+                  "attack": 15,
+                  "defense": 0
+                },
+                {
+                  "id": "bailangshan_soldier",
+                  "name": "오환 선봉병",
+                  "hp": 55,
+                  "attack": 15,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 159,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 159,
+          "spawn_count": 3,
+          "gold": 20,
+          "xp": 100
+        },
+        {
+          "id": "bailangshan_guard",
+          "name": "오환 호위병",
+          "boss": false,
+          "elite": false,
+          "enhanced": true,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "bailangshan_guard_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 77,
+                  "attack": 16,
+                  "defense": 0
+                },
+                {
+                  "id": "bailangshan_guard_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 77,
+                  "attack": 16,
+                  "defense": 0
+                },
+                {
+                  "id": "bailangshan_guard",
+                  "name": "오환 호위병",
+                  "hp": 74,
+                  "attack": 16,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 228,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 228,
+          "spawn_count": 3,
+          "gold": 32,
+          "xp": 100
+        },
+        {
+          "id": "bailangshan_captain",
+          "name": "북방 수비대장",
+          "boss": false,
+          "elite": true,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "bailangshan_captain_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 101,
+                  "attack": 18,
+                  "defense": 0
+                },
+                {
+                  "id": "bailangshan_captain_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 101,
+                  "attack": 18,
+                  "defense": 0
+                },
+                {
+                  "id": "bailangshan_captain",
+                  "name": "북방 수비대장",
+                  "hp": 98,
+                  "attack": 18,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 300,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 300,
+          "spawn_count": 3,
+          "gold": 45,
+          "xp": 100
+        },
+        {
+          "id": "ta_dun",
+          "name": "답돈",
+          "boss": true,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "ta_dun_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 237,
+                  "attack": 25,
+                  "defense": 0
+                },
+                {
+                  "id": "ta_dun_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 237,
+                  "attack": 25,
+                  "defense": 0
+                },
+                {
+                  "id": "ta_dun",
+                  "name": "답돈",
+                  "hp": 233,
+                  "attack": 25,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 707,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            },
+            {
+              "name": "답돈의 결전",
+              "actors": [
+                {
+                  "id": "ta_dun_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 263,
+                  "attack": 26,
+                  "defense": 0
+                },
+                {
+                  "id": "ta_dun_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 263,
+                  "attack": 26,
+                  "defense": 0
+                },
+                {
+                  "id": "ta_dun",
+                  "name": "답돈",
+                  "hp": 267,
+                  "attack": 26,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 793,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 1500,
+          "spawn_count": 6,
+          "gold": 100,
+          "xp": 0
+        }
+      ],
+      "boss_hp": 1500,
+      "boss_delta": {
+        "amount": 201,
+        "percent": 15.47,
+        "previous": 1299
+      },
+      "grants": {
+        "meta_coins": 2500,
+        "territory_merit": 650,
+        "premium_gems": 108,
+        "territory_material": 200,
+        "recruit_ticket": 2
+      },
+      "rewards": [
+        {
+          "id": "meta_coins",
+          "name": "동전",
+          "amount": 2500,
+          "delta": {
+            "amount": -200,
+            "percent": -7.41,
+            "previous": 2700
+          }
+        },
+        {
+          "id": "territory_merit",
+          "name": "치적",
+          "amount": 650,
+          "delta": {
+            "amount": -50,
+            "percent": -7.14,
+            "previous": 700
+          }
+        },
+        {
+          "id": "premium_gems",
+          "name": "보석",
+          "amount": 108,
+          "delta": {
+            "amount": -22,
+            "percent": -16.92,
+            "previous": 130
+          }
+        },
+        {
+          "id": "territory_material",
+          "name": "영지 자재",
+          "amount": 200,
+          "delta": {
+            "amount": -20,
+            "percent": -9.09,
+            "previous": 220
+          }
+        },
+        {
+          "id": "recruit_ticket",
+          "name": "일반 등용패",
+          "amount": 2,
+          "delta": {
+            "amount": 0,
+            "percent": 0.0,
+            "previous": 2
+          }
+        },
+        {
+          "id": "zhang_he",
+          "name": "장합 카드",
+          "amount": 0,
+          "delta": {
+            "amount": -1,
+            "percent": -100.0,
+            "previous": 1
+          }
+        }
+      ],
+      "content_path": "data/tutorial/attack_rotation/chapter_four_bailangshan.json",
+      "board_path": "data/boards/chapter_four_bailangshan.json",
+      "difficulty": {
+        "hp": 2.733333,
+        "attack": 1.255,
+        "boss_hp": 3.333333,
+        "boss_attack": 1.297297,
+        "tutorial_safety": false,
+        "stat_scale": {
+          "hp": 1.4,
+          "attack_offset": 10
+        }
+      },
+      "ruler": {
+        "id": "liu_bei",
+        "display_name": "유비",
+        "max_hp": 48,
+        "attack": 4,
+        "starting_gold": 60,
+        "starting_level": 1,
+        "max_level": 16,
+        "max_owned_generals": 15,
+        "starting_experience": 0,
+        "experience_to_next_level": 100
+      },
+      "events": [
+        {
+          "id": "bailangshan_camp",
+          "type": "start_rest",
+          "title": "백랑산·유성 야영지",
+          "description": "전열을 정비하고 다음 진군을 준비합니다.",
+          "default_option_id": "rest_recover",
+          "options": [
+            {
+              "id": "rest_recover",
+              "label": "부상병을 치료한다",
+              "description": "체력을 22 회복합니다.",
+              "cost": 0,
+              "tone": "heal",
+              "effect": {
+                "heal": 22
+              }
+            },
+            {
+              "id": "train_general",
+              "label": "장수를 훈련한다",
+              "description": "보유 장수의 원정 레벨을 1 올립니다. 최대 3레벨.",
+              "cost": 0,
+              "tone": "power",
+              "effect": {
+                "open_upgrade": true
+              }
+            },
+            {
+              "id": "leave_rest",
+              "label": "바로 진군한다",
+              "description": "아무 효과 없이 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {}
+            }
+          ]
+        },
+        {
+          "id": "bailangshan_market",
+          "type": "shop",
+          "title": "백랑산·유성 보급대",
+          "description": "원정에서 모은 금으로 회복과 전력을 보충합니다.",
+          "default_option_id": "leave_shop",
+          "options": [
+            {
+              "id": "buy_medicine",
+              "label": "약재 구매",
+              "description": "체력을 22 회복합니다.",
+              "cost": 20,
+              "tone": "heal",
+              "effect": {
+                "heal": 22
+              }
+            },
+            {
+              "id": "buy_field_rations",
+              "label": "군량 보강",
+              "description": "최대 체력과 현재 체력이 3 증가합니다.",
+              "cost": 35,
+              "tone": "heal",
+              "effect": {
+                "max_hp": 3
+              }
+            },
+            {
+              "id": "sharpen_blades",
+              "label": "무기 연마",
+              "description": "이번 원정에서 유비의 공격력이 1 증가합니다.",
+              "cost": 55,
+              "tone": "power",
+              "effect": {
+                "attack": 1
+              }
+            },
+            {
+              "id": "reinforce_armor",
+              "label": "갑옷 보강",
+              "description": "이번 원정에서 유비의 방어력이 1 증가합니다.",
+              "cost": 45,
+              "tone": "safe",
+              "effect": {
+                "defense": 1
+              }
+            },
+            {
+              "id": "hire_wandering_general",
+              "label": "장수 고용",
+              "description": "이번에 정해진 한 등급의 장수 3명 중 한 명을 고용합니다.",
+              "cost": 70,
+              "tone": "power",
+              "effect": {
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "leave_shop",
+              "label": "나가기",
+              "description": "구매를 마치고 남은 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "leave_shop": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "bailangshan_rescue",
+          "type": "unknown",
+          "title": "진지 사이의 부상병",
+          "description": "백랑산·유성의 진군로에 아군이 고립됐습니다.\n위험을 감수해 합류시키거나 안전한 길을 열어주세요.",
+          "image_id": "trapped_officer",
+          "default_option_id": "open_escape_route",
+          "options": [
+            {
+              "id": "rescue_guard",
+              "label": "호위대를 구출한다",
+              "description": "체력9을 잃고 보유 장수 후보를 영입하거나 강화합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 9,
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "open_escape_route",
+              "label": "안전한 길로 안내한다",
+              "description": "체력을8 회복합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "heal": 8
+              }
+            }
+          ]
+        },
+        {
+          "id": "bailangshan_supplies",
+          "type": "unknown",
+          "title": "백랑산·유성 보급선",
+          "description": "백랑산·유성의 보급로에서 남은 군량을 찾았습니다.\n당장 쓸 자금과 다음 휴식의 보급을 고르세요.",
+          "image_id": "hidden_storehouse",
+          "default_option_id": "send_rations",
+          "options": [
+            {
+              "id": "salvage_supplies",
+              "label": "당장 쓸 물자를 챙긴다",
+              "description": "원정 금24을 얻습니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "gold": 24
+              }
+            },
+            {
+              "id": "send_rations",
+              "label": "피난 진영으로 군량을 보낸다",
+              "description": "다음 휴식의 회복량이14 증가합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "camp_supply",
+                  "amount": 14
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bailangshan_armory",
+          "type": "unknown",
+          "title": "공성 병기 잔해",
+          "description": "백랑산·유성의 무기를 직접 운반하려면 위험을 감수해야 합니다.\n당장 쓸 무장과 다음 보급대의 할인을 비교하세요.",
+          "image_id": "burned_granary",
+          "default_option_id": "mark_storehouse",
+          "options": [
+            {
+              "id": "carry_weapons",
+              "label": "무기를 직접 운반한다",
+              "description": "체력8을 잃고 이번 원정 공격력이1 증가합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 8,
+                "attack": 1
+              }
+            },
+            {
+              "id": "mark_storehouse",
+              "label": "보급 상인에게 위치를 알린다",
+              "description": "다음 상점 구매에서 금20을 할인받습니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "shop_discount",
+                  "amount": 20
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bailangshan_scout",
+          "type": "unknown",
+          "title": "중군 동향",
+          "description": "대군의 압박을 준비하는 적을 발견했습니다.\n직접 맞서 전투 보상을 얻거나 다음 적을 정찰하세요.",
+          "image_id": "night_watch",
+          "default_option_id": "read_pursuit",
+          "options": [
+            {
+              "id": "hold_pursuit",
+              "label": "수비대를 돌파한다",
+              "description": "수비대와 전투합니다. 승리하면 정상 전투 보상을 받습니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "start_encounter": "bailangshan_soldier"
+              }
+            },
+            {
+              "id": "read_pursuit",
+              "label": "추격 방향을 읽고 우회한다",
+              "description": "다음 전투의 적 일반 공격력을2 낮춥니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "scout",
+                  "amount": 2
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "growth": {
+        "total_upgrades": 25,
+        "axes": {
+          "might": 11,
+          "command": 7,
+          "guard": 7
+        },
+        "boss_hp_budget": 1500,
+        "stats": {
+          "attack": 21,
+          "max_hp": 90,
+          "defense": 17
+        },
+        "total_merit_cost": 4595,
+        "next_upgrade_cost": 550,
+        "prior_first_clear_merit": 4435,
+        "first_clear_affordable_upgrades": 24,
+        "extra_merit": 160,
+        "training_cycles": [
+          5,
+          4,
+          3
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
+        ],
+        "chapter_start": false
+      },
+      "balance_samples": null,
+      "study_current": false,
+      "encounter_plan": {
+        "kind": "slay",
+        "steps": 30,
+        "nodes": 84,
+        "counts": {
+          "recruit": 7,
+          "battle": 30,
+          "event": 9,
+          "elite": 15,
+          "camp": 10,
+          "shop": 10,
+          "midboss": 2,
+          "boss": 1
+        },
+        "metrics": {
+          "battles": {
+            "min": 10,
+            "max": 24,
+            "expected": 17.61
+          },
+          "events": {
+            "min": 0,
+            "max": 7,
+            "expected": 2.88
+          },
+          "support": {
+            "min": 4,
+            "max": 15,
+            "expected": 9.51
+          },
+          "enemies": {
+            "min": 33,
+            "max": 75,
+            "expected": 55.83
+          },
+          "gold": {
+            "min": 440,
+            "max": 907,
+            "expected": 658.68
+          },
+          "xp": {
+            "min": 900,
+            "max": 2300,
+            "expected": 1660.94
+          }
+        },
+        "lanes": [
+          {
+            "id": "flank",
+            "name": "측면로",
+            "hp_percent": 85,
+            "attack_percent": 110
+          },
+          {
+            "id": "front",
+            "name": "중앙로",
+            "hp_percent": 100,
+            "attack_percent": 100
+          },
+          {
+            "id": "supply",
+            "name": "보급로",
+            "hp_percent": 110,
+            "attack_percent": 90
+          }
+        ],
+        "profile": "data/campaign/slay_board.json",
+        "target_seconds": [
+          600,
+          900
+        ],
+        "note": "완주 조건·갈림길마다 연결된 선택지를 같은 확률로 선택한 분석값. 일반 틀은 시드 홀짝을 동등 평균. 적군 수는 페이즈마다 새로 등장하는 개체 합계. 중간보스2·최종보스1 필수. 승률/실제 선택 경향/초당 수익은 미측정. 전투 금·경험치는 사건 보상과 구매를 제외."
+      }
+    },
+    {
       "id": "chapter_five_xinye",
-      "number": 14,
+      "number": 16,
       "title": "5-1 신야",
       "chapter": "제5장",
       "board_type": "pokemon",
@@ -9204,9 +10542,9 @@
       ],
       "boss_hp": 1700,
       "boss_delta": {
-        "amount": 401,
-        "percent": 30.87,
-        "previous": 1299
+        "amount": 200,
+        "percent": 13.33,
+        "previous": 1500
       },
       "grants": {
         "meta_coins": 2300,
@@ -9221,9 +10559,9 @@
           "name": "동전",
           "amount": 2300,
           "delta": {
-            "amount": -400,
-            "percent": -14.81,
-            "previous": 2700
+            "amount": -200,
+            "percent": -8.0,
+            "previous": 2500
           }
         },
         {
@@ -9231,9 +10569,9 @@
           "name": "치적",
           "amount": 600,
           "delta": {
-            "amount": -100,
-            "percent": -14.29,
-            "previous": 700
+            "amount": -50,
+            "percent": -7.69,
+            "previous": 650
           }
         },
         {
@@ -9241,9 +10579,9 @@
           "name": "보석",
           "amount": 85,
           "delta": {
-            "amount": -45,
-            "percent": -34.62,
-            "previous": 130
+            "amount": -23,
+            "percent": -21.3,
+            "previous": 108
           }
         },
         {
@@ -9251,9 +10589,9 @@
           "name": "영지 자재",
           "amount": 180,
           "delta": {
-            "amount": -40,
-            "percent": -18.18,
-            "previous": 220
+            "amount": -20,
+            "percent": -10.0,
+            "previous": 200
           }
         },
         {
@@ -9264,16 +10602,6 @@
             "amount": -1,
             "percent": -50.0,
             "previous": 2
-          }
-        },
-        {
-          "id": "zhang_he",
-          "name": "장합 카드",
-          "amount": 0,
-          "delta": {
-            "amount": -1,
-            "percent": -100.0,
-            "previous": 1
           }
         }
       ],
@@ -9556,13 +10884,18 @@
         },
         "total_merit_cost": 5145,
         "next_upgrade_cost": 596,
-        "prior_first_clear_merit": 4200,
-        "first_clear_affordable_upgrades": 24,
-        "extra_merit": 945,
+        "prior_first_clear_merit": 5085,
+        "first_clear_affordable_upgrades": 25,
+        "extra_merit": 60,
         "training_cycles": [
-          60,
-          40,
-          30
+          2,
+          2,
+          1
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -9603,7 +10936,7 @@
     },
     {
       "id": "chapter_five_xiangyang_escape",
-      "number": 15,
+      "number": 17,
       "title": "5-2 양양 탈출",
       "chapter": "제5장",
       "board_type": "slay",
@@ -10092,13 +11425,18 @@
         },
         "total_merit_cost": 5741,
         "next_upgrade_cost": 644,
-        "prior_first_clear_merit": 4800,
-        "first_clear_affordable_upgrades": 25,
-        "extra_merit": 941,
+        "prior_first_clear_merit": 5685,
+        "first_clear_affordable_upgrades": 26,
+        "extra_merit": 56,
         "training_cycles": [
-          59,
-          40,
-          30
+          2,
+          2,
+          1
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -10180,7 +11518,7 @@
     },
     {
       "id": "chapter_five_changban",
-      "number": 16,
+      "number": 18,
       "title": "5-3 장판",
       "chapter": "제5장",
       "board_type": "monopoly",
@@ -10680,13 +12018,18 @@
         },
         "total_merit_cost": 6385,
         "next_upgrade_cost": 694,
-        "prior_first_clear_merit": 5500,
-        "first_clear_affordable_upgrades": 26,
-        "extra_merit": 885,
+        "prior_first_clear_merit": 6385,
+        "first_clear_affordable_upgrades": 28,
+        "extra_merit": 0,
         "training_cycles": [
-          56,
-          37,
-          28
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -10754,7 +12097,7 @@
     },
     {
       "id": "chapter_six_yangtze",
-      "number": 17,
+      "number": 19,
       "title": "6-1 장강 수전",
       "chapter": "제6장",
       "board_type": "pokemon",
@@ -11323,13 +12666,18 @@
         },
         "total_merit_cost": 7825,
         "next_upgrade_cost": 800,
-        "prior_first_clear_merit": 6450,
-        "first_clear_affordable_upgrades": 28,
-        "extra_merit": 1375,
+        "prior_first_clear_merit": 7335,
+        "first_clear_affordable_upgrades": 29,
+        "extra_merit": 490,
         "training_cycles": [
-          86,
-          58,
-          43
+          16,
+          11,
+          8
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -11370,7 +12718,7 @@
     },
     {
       "id": "chapter_six_chained_fleet",
-      "number": 18,
+      "number": 20,
       "title": "6-2 연환선",
       "chapter": "제6장",
       "board_type": "slay",
@@ -11859,13 +13207,18 @@
         },
         "total_merit_cost": 8625,
         "next_upgrade_cost": 856,
-        "prior_first_clear_merit": 7300,
-        "first_clear_affordable_upgrades": 29,
-        "extra_merit": 1325,
+        "prior_first_clear_merit": 8185,
+        "first_clear_affordable_upgrades": 30,
+        "extra_merit": 440,
         "training_cycles": [
-          83,
-          56,
-          42
+          14,
+          10,
+          7
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -11947,7 +13300,7 @@
     },
     {
       "id": "chapter_six_red_cliffs",
-      "number": 19,
+      "number": 21,
       "title": "6-3 적벽 화공",
       "chapter": "제6장",
       "board_type": "monopoly",
@@ -12447,13 +13800,18 @@
         },
         "total_merit_cost": 9481,
         "next_upgrade_cost": 914,
-        "prior_first_clear_merit": 8300,
-        "first_clear_affordable_upgrades": 30,
-        "extra_merit": 1181,
+        "prior_first_clear_merit": 9185,
+        "first_clear_affordable_upgrades": 31,
+        "extra_merit": 296,
         "training_cycles": [
-          74,
-          50,
-          37
+          10,
+          7,
+          5
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -12520,7 +13878,7 @@
     },
     {
       "id": "chapter_seven_nanjun",
-      "number": 20,
+      "number": 22,
       "title": "7-1 남군",
       "chapter": "제7장",
       "board_type": "pokemon",
@@ -12545,18 +13903,18 @@
                 {
                   "id": "nanjun_soldier",
                   "name": "남군 수비병",
-                  "hp": 372,
+                  "hp": 247,
                   "attack": 22,
                   "defense": 0
                 }
               ],
-              "hp_total": 372,
+              "hp_total": 247,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 372,
+          "hp_total": 247,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -12574,18 +13932,18 @@
                 {
                   "id": "nanjun_guard",
                   "name": "남군 정예병",
-                  "hp": 540,
+                  "hp": 358,
                   "attack": 24,
                   "defense": 0
                 }
               ],
-              "hp_total": 540,
+              "hp_total": 358,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 540,
+          "hp_total": 358,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -12603,18 +13961,18 @@
                 {
                   "id": "nanjun_captain",
                   "name": "남군 수비대장",
-                  "hp": 709,
+                  "hp": 470,
                   "attack": 25,
                   "defense": 0
                 }
               ],
-              "hp_total": 709,
+              "hp_total": 470,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 709,
+          "hp_total": 470,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -12632,12 +13990,12 @@
                 {
                   "id": "cao_ren",
                   "name": "조인",
-                  "hp": 1651,
-                  "attack": 30,
+                  "hp": 1403,
+                  "attack": 25,
                   "defense": 0
                 }
               ],
-              "hp_total": 1651,
+              "hp_total": 1403,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -12648,27 +14006,27 @@
                 {
                   "id": "cao_ren",
                   "name": "조인",
-                  "hp": 1849,
-                  "attack": 31,
+                  "hp": 1572,
+                  "attack": 27,
                   "defense": 0
                 }
               ],
-              "hp_total": 1849,
+              "hp_total": 1572,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 3500,
+          "hp_total": 2975,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 3500,
+      "boss_hp": 2975,
       "boss_delta": {
-        "amount": 800,
-        "percent": 29.63,
+        "amount": 275,
+        "percent": 10.19,
         "previous": 2700
       },
       "grants": {
@@ -12743,10 +14101,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_seven_nanjun.json",
       "board_path": "data/boards/chapter_seven_nanjun.json",
       "difficulty": {
-        "hp": 5.809717,
+        "hp": 3.854251,
         "attack": 1.395,
-        "boss_hp": 7.08502,
-        "boss_attack": 1.24898,
+        "boss_hp": 6.022267,
+        "boss_attack": 1.061633,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.315789,
@@ -13011,7 +14369,10 @@
           "command": 10,
           "guard": 9
         },
-        "boss_hp_budget": 3500,
+        "boss_hp_budget": 2975,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 25,
           "max_hp": 108,
@@ -13019,13 +14380,18 @@
         },
         "total_merit_cost": 11369,
         "next_upgrade_cost": 1036,
-        "prior_first_clear_merit": 9700,
-        "first_clear_affordable_upgrades": 32,
-        "extra_merit": 1669,
+        "prior_first_clear_merit": 10585,
+        "first_clear_affordable_upgrades": 33,
+        "extra_merit": 784,
         "training_cycles": [
-          105,
-          70,
-          53
+          25,
+          17,
+          13
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -13065,9 +14431,583 @@
       }
     },
     {
+      "id": "chapter_seven_tongguan",
+      "number": 23,
+      "title": "7-2 동관·위남",
+      "chapter": "제7장",
+      "board_type": "monopoly",
+      "status": "신규 전용 지형·적·보스 연결 · Godot 화면/진행·복원·정산 검증 · 역사 사건 적용",
+      "concept": "동관의 관문과 위수의 나루가 전선을 가릅니다. 도하와 강변 진지를 잇는 길을 고르세요. 마초의 기병대와 결전을 치릅니다.",
+      "objective": "위수의 나루를 확보하고 관중 연합군을 돌파하세요.",
+      "boss_tips": "강한 한 번의 공격.\n\n마비가 적의 공격 행동을 취소합니다. 마비가 실패할 때도 버틸 전력을 준비하세요.",
+      "combat_concept": "단일 강적 · 벼락 연쇄",
+      "chapter_final": false,
+      "new_map_ready": true,
+      "encounters": [
+        {
+          "id": "tongguan_soldier",
+          "name": "관중 창병",
+          "boss": false,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "강한 한 번의 공격",
+              "actors": [
+                {
+                  "id": "tongguan_soldier",
+                  "name": "관중 창병",
+                  "hp": 254,
+                  "attack": 24,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 254,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 254,
+          "spawn_count": 1,
+          "gold": 20,
+          "xp": 100
+        },
+        {
+          "id": "tongguan_guard",
+          "name": "관중 정예병",
+          "boss": false,
+          "elite": false,
+          "enhanced": true,
+          "phases": [
+            {
+              "name": "강한 한 번의 공격",
+              "actors": [
+                {
+                  "id": "tongguan_guard",
+                  "name": "관중 정예병",
+                  "hp": 370,
+                  "attack": 25,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 370,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 370,
+          "spawn_count": 1,
+          "gold": 32,
+          "xp": 100
+        },
+        {
+          "id": "tongguan_captain",
+          "name": "위수 수비대장",
+          "boss": false,
+          "elite": true,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "강한 한 번의 공격",
+              "actors": [
+                {
+                  "id": "tongguan_captain",
+                  "name": "위수 수비대장",
+                  "hp": 486,
+                  "attack": 27,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 486,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 486,
+          "spawn_count": 1,
+          "gold": 45,
+          "xp": 100
+        },
+        {
+          "id": "ma_chao",
+          "name": "마초",
+          "boss": true,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "강한 한 번의 공격",
+              "actors": [
+                {
+                  "id": "ma_chao",
+                  "name": "마초",
+                  "hp": 1439,
+                  "attack": 25,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 1439,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            },
+            {
+              "name": "마초의 결전",
+              "actors": [
+                {
+                  "id": "ma_chao",
+                  "name": "마초",
+                  "hp": 1620,
+                  "attack": 27,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 1620,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 3059,
+          "spawn_count": 2,
+          "gold": 100,
+          "xp": 0
+        }
+      ],
+      "boss_hp": 3059,
+      "boss_delta": {
+        "amount": 84,
+        "percent": 2.82,
+        "previous": 2975
+      },
+      "grants": {
+        "meta_coins": 4500,
+        "territory_merit": 1175,
+        "premium_gems": 138,
+        "territory_material": 415,
+        "recruit_ticket": 1
+      },
+      "rewards": [
+        {
+          "id": "meta_coins",
+          "name": "동전",
+          "amount": 4500,
+          "delta": {
+            "amount": 300,
+            "percent": 7.14,
+            "previous": 4200
+          }
+        },
+        {
+          "id": "territory_merit",
+          "name": "치적",
+          "amount": 1175,
+          "delta": {
+            "amount": 75,
+            "percent": 6.82,
+            "previous": 1100
+          }
+        },
+        {
+          "id": "premium_gems",
+          "name": "보석",
+          "amount": 138,
+          "delta": {
+            "amount": 8,
+            "percent": 6.15,
+            "previous": 130
+          }
+        },
+        {
+          "id": "territory_material",
+          "name": "영지 자재",
+          "amount": 415,
+          "delta": {
+            "amount": 35,
+            "percent": 9.21,
+            "previous": 380
+          }
+        },
+        {
+          "id": "recruit_ticket",
+          "name": "일반 등용패",
+          "amount": 1,
+          "delta": {
+            "amount": 0,
+            "percent": 0.0,
+            "previous": 1
+          }
+        }
+      ],
+      "content_path": "data/tutorial/attack_rotation/chapter_seven_tongguan.json",
+      "board_path": "data/boards/chapter_seven_tongguan.json",
+      "difficulty": {
+        "hp": 3.854251,
+        "attack": 1.395,
+        "boss_hp": 6.022267,
+        "boss_attack": 1.061633,
+        "tutorial_safety": false,
+        "stat_scale": {
+          "hp": 1.315789,
+          "attack_offset": 10
+        }
+      },
+      "ruler": {
+        "id": "liu_bei",
+        "display_name": "유비",
+        "max_hp": 48,
+        "attack": 4,
+        "starting_gold": 60,
+        "starting_level": 1,
+        "max_level": 16,
+        "max_owned_generals": 15,
+        "starting_experience": 0,
+        "experience_to_next_level": 100
+      },
+      "events": [
+        {
+          "id": "tongguan_camp",
+          "type": "start_rest",
+          "title": "동관·위남 야영지",
+          "description": "전열을 정비하고 다음 진군을 준비합니다.",
+          "default_option_id": "rest_recover",
+          "options": [
+            {
+              "id": "rest_recover",
+              "label": "부상병을 치료한다",
+              "description": "체력을 28 회복합니다.",
+              "cost": 0,
+              "tone": "heal",
+              "effect": {
+                "heal": 28
+              }
+            },
+            {
+              "id": "train_general",
+              "label": "장수를 훈련한다",
+              "description": "보유 장수의 원정 레벨을 1 올립니다. 최대 3레벨.",
+              "cost": 0,
+              "tone": "power",
+              "effect": {
+                "open_upgrade": true
+              }
+            },
+            {
+              "id": "leave_rest",
+              "label": "바로 진군한다",
+              "description": "아무 효과 없이 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {}
+            }
+          ]
+        },
+        {
+          "id": "tongguan_market",
+          "type": "shop",
+          "title": "동관·위남 보급대",
+          "description": "원정에서 모은 금으로 회복과 전력을 보충합니다.",
+          "default_option_id": "leave_shop",
+          "options": [
+            {
+              "id": "buy_medicine",
+              "label": "약재 구매",
+              "description": "체력을 28 회복합니다.",
+              "cost": 20,
+              "tone": "heal",
+              "effect": {
+                "heal": 28
+              }
+            },
+            {
+              "id": "buy_field_rations",
+              "label": "군량 보강",
+              "description": "최대 체력과 현재 체력이 3 증가합니다.",
+              "cost": 35,
+              "tone": "heal",
+              "effect": {
+                "max_hp": 3
+              }
+            },
+            {
+              "id": "sharpen_blades",
+              "label": "무기 연마",
+              "description": "이번 원정에서 유비의 공격력이 1 증가합니다.",
+              "cost": 55,
+              "tone": "power",
+              "effect": {
+                "attack": 1
+              }
+            },
+            {
+              "id": "reinforce_armor",
+              "label": "갑옷 보강",
+              "description": "이번 원정에서 유비의 방어력이 1 증가합니다.",
+              "cost": 45,
+              "tone": "safe",
+              "effect": {
+                "defense": 1
+              }
+            },
+            {
+              "id": "hire_wandering_general",
+              "label": "장수 고용",
+              "description": "이번에 정해진 한 등급의 장수 3명 중 한 명을 고용합니다.",
+              "cost": 70,
+              "tone": "power",
+              "effect": {
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "leave_shop",
+              "label": "나가기",
+              "description": "구매를 마치고 남은 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "leave_shop": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "tongguan_rescue",
+          "type": "unknown",
+          "title": "고립된 공성대",
+          "description": "동관·위남의 진군로에 아군이 고립됐습니다.\n위험을 감수해 합류시키거나 안전한 길을 열어주세요.",
+          "image_id": "trapped_officer",
+          "default_option_id": "open_escape_route",
+          "options": [
+            {
+              "id": "rescue_guard",
+              "label": "호위대를 구출한다",
+              "description": "체력12을 잃고 보유 장수 후보를 영입하거나 강화합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 12,
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "open_escape_route",
+              "label": "안전한 길로 안내한다",
+              "description": "체력을11 회복합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "heal": 11
+              }
+            }
+          ]
+        },
+        {
+          "id": "tongguan_supplies",
+          "type": "unknown",
+          "title": "성문 보급로",
+          "description": "동관·위남의 보급로에서 남은 군량을 찾았습니다.\n당장 쓸 자금과 다음 휴식의 보급을 고르세요.",
+          "image_id": "hidden_storehouse",
+          "default_option_id": "send_rations",
+          "options": [
+            {
+              "id": "salvage_supplies",
+              "label": "당장 쓸 물자를 챙긴다",
+              "description": "원정 금30을 얻습니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "gold": 30
+              }
+            },
+            {
+              "id": "send_rations",
+              "label": "피난 진영으로 군량을 보낸다",
+              "description": "다음 휴식의 회복량이17 증가합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "camp_supply",
+                  "amount": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tongguan_armory",
+          "type": "unknown",
+          "title": "부서진 공성탑",
+          "description": "동관·위남의 무기를 직접 운반하려면 위험을 감수해야 합니다.\n당장 쓸 무장과 다음 보급대의 할인을 비교하세요.",
+          "image_id": "burned_granary",
+          "default_option_id": "mark_storehouse",
+          "options": [
+            {
+              "id": "carry_weapons",
+              "label": "무기를 직접 운반한다",
+              "description": "체력11을 잃고 이번 원정 공격력이1 증가합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 11,
+                "attack": 1
+              }
+            },
+            {
+              "id": "mark_storehouse",
+              "label": "보급 상인에게 위치를 알린다",
+              "description": "다음 상점 구매에서 금20을 할인받습니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "shop_discount",
+                  "amount": 20
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "tongguan_scout",
+          "type": "unknown",
+          "title": "수비대 교대",
+          "description": "성문 공방을 준비하는 적을 발견했습니다.\n직접 맞서 전투 보상을 얻거나 다음 적을 정찰하세요.",
+          "image_id": "night_watch",
+          "default_option_id": "read_pursuit",
+          "options": [
+            {
+              "id": "hold_pursuit",
+              "label": "수비대를 돌파한다",
+              "description": "수비대와 전투합니다. 승리하면 정상 전투 보상을 받습니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "start_encounter": "tongguan_soldier"
+              }
+            },
+            {
+              "id": "read_pursuit",
+              "label": "추격 방향을 읽고 우회한다",
+              "description": "다음 전투의 적 일반 공격력을2 낮춥니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "scout",
+                  "amount": 2
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "growth": {
+        "total_upgrades": 34,
+        "axes": {
+          "might": 15,
+          "command": 10,
+          "guard": 9
+        },
+        "boss_hp_budget": 3060,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
+        "stats": {
+          "attack": 25,
+          "max_hp": 108,
+          "defense": 19
+        },
+        "total_merit_cost": 11369,
+        "next_upgrade_cost": 1036,
+        "prior_first_clear_merit": 11685,
+        "first_clear_affordable_upgrades": 34,
+        "extra_merit": 0,
+        "training_cycles": [
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
+        ],
+        "chapter_start": false
+      },
+      "balance_samples": null,
+      "study_current": false,
+      "encounter_plan": {
+        "kind": "monopoly",
+        "map_id": "tongguan_routes",
+        "cells": 55,
+        "edges": 56,
+        "rolls": 30,
+        "counts": {
+          "camp": 1,
+          "shop": 1,
+          "heal": 8,
+          "event": 15,
+          "gate": 2,
+          "battle": 21,
+          "loot": 7
+        },
+        "profile": "data/boards/layouts/tongguan_routes.json",
+        "routes": [
+          {
+            "id": "puban_approach",
+            "steps": 8,
+            "effect": {
+              "heal": 10
+            }
+          },
+          {
+            "id": "pass_front",
+            "steps": 8,
+            "effect": {
+              "elite": 1,
+              "gold": 25
+            }
+          },
+          {
+            "id": "westbank_crossing",
+            "steps": 8,
+            "effect": {}
+          },
+          {
+            "id": "bank_turn",
+            "steps": 8,
+            "effect": {
+              "recruit": 1
+            }
+          },
+          {
+            "id": "river_flank",
+            "steps": 8,
+            "effect": {}
+          },
+          {
+            "id": "pass_road",
+            "steps": 8,
+            "effect": {}
+          },
+          {
+            "id": "coalition_camp",
+            "steps": 8,
+            "effect": {}
+          }
+        ],
+        "note": "신규 발급 전용 분기 지도. 최대30회 이동 뒤 최종보스, 장판은 출구 도착 시 조기 결전. 10회 이후 첫 관문/진영에서 중간보스. 진영/상점 통과 정지 뒤 남은 눈을 잇고, 통행료·물때·동풍·호송·투자 만기와 일회 완주 효과를 실제 원정에 적용. 경로 선택/보급에 따라 착지 수가 달라 균등 순환판 밀도를 대입하지 않음. 기발급 순환판은 원래 지도 유지."
+      }
+    },
+    {
       "id": "chapter_seven_yizhou",
-      "number": 21,
-      "title": "7-2 익주",
+      "number": 24,
+      "title": "7-3 익주",
       "chapter": "제7장",
       "board_type": "slay",
       "status": "산지/고갯길 전용 지도/시작 카메라 제작 · 실제 Godot 검증 · 외형 검토",
@@ -13091,32 +15031,32 @@
                 {
                   "id": "yizhou_soldier_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 131,
+                  "hp": 87,
                   "attack": 24,
                   "defense": 0
                 },
                 {
                   "id": "yizhou_soldier_guard_2",
                   "name": "우익 호위병",
-                  "hp": 131,
+                  "hp": 87,
                   "attack": 24,
                   "defense": 0
                 },
                 {
                   "id": "yizhou_soldier",
                   "name": "익주 수비병",
-                  "hp": 131,
+                  "hp": 87,
                   "attack": 24,
                   "defense": 0
                 }
               ],
-              "hp_total": 393,
+              "hp_total": 261,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 393,
+          "hp_total": 261,
           "spawn_count": 3,
           "gold": 20,
           "xp": 100
@@ -13134,32 +15074,32 @@
                 {
                   "id": "yizhou_guard_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 190,
+                  "hp": 126,
                   "attack": 25,
                   "defense": 0
                 },
                 {
                   "id": "yizhou_guard_guard_2",
                   "name": "우익 호위병",
-                  "hp": 190,
+                  "hp": 126,
                   "attack": 25,
                   "defense": 0
                 },
                 {
                   "id": "yizhou_guard",
                   "name": "익주 정예병",
-                  "hp": 190,
+                  "hp": 126,
                   "attack": 25,
                   "defense": 0
                 }
               ],
-              "hp_total": 570,
+              "hp_total": 378,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 570,
+          "hp_total": 378,
           "spawn_count": 3,
           "gold": 32,
           "xp": 100
@@ -13177,32 +15117,32 @@
                 {
                   "id": "yizhou_captain_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 250,
+                  "hp": 166,
                   "attack": 27,
                   "defense": 0
                 },
                 {
                   "id": "yizhou_captain_guard_2",
                   "name": "우익 호위병",
-                  "hp": 250,
+                  "hp": 166,
                   "attack": 27,
                   "defense": 0
                 },
                 {
                   "id": "yizhou_captain",
                   "name": "익주 수비대장",
-                  "hp": 250,
+                  "hp": 166,
                   "attack": 27,
                   "defense": 0
                 }
               ],
-              "hp_total": 750,
+              "hp_total": 498,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 750,
+          "hp_total": 498,
           "spawn_count": 3,
           "gold": 45,
           "xp": 100
@@ -13220,26 +15160,26 @@
                 {
                   "id": "liu_zhang_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 580,
-                  "attack": 31,
+                  "hp": 493,
+                  "attack": 26,
                   "defense": 0
                 },
                 {
                   "id": "liu_zhang_guard_2",
                   "name": "우익 호위병",
-                  "hp": 580,
-                  "attack": 31,
+                  "hp": 493,
+                  "attack": 26,
                   "defense": 0
                 },
                 {
                   "id": "liu_zhang",
                   "name": "유장",
-                  "hp": 580,
-                  "attack": 31,
+                  "hp": 493,
+                  "attack": 26,
                   "defense": 0
                 }
               ],
-              "hp_total": 1740,
+              "hp_total": 1479,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -13250,42 +15190,42 @@
                 {
                   "id": "liu_zhang_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 653,
-                  "attack": 32,
+                  "hp": 555,
+                  "attack": 27,
                   "defense": 0
                 },
                 {
                   "id": "liu_zhang_guard_2",
                   "name": "우익 호위병",
-                  "hp": 653,
-                  "attack": 32,
+                  "hp": 555,
+                  "attack": 27,
                   "defense": 0
                 },
                 {
                   "id": "liu_zhang",
                   "name": "유장",
-                  "hp": 653,
-                  "attack": 32,
+                  "hp": 555,
+                  "attack": 27,
                   "defense": 0
                 }
               ],
-              "hp_total": 1959,
+              "hp_total": 1665,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 3699,
+          "hp_total": 3144,
           "spawn_count": 6,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 3699,
+      "boss_hp": 3144,
       "boss_delta": {
-        "amount": 199,
-        "percent": 5.69,
-        "previous": 3500
+        "amount": 85,
+        "percent": 2.78,
+        "previous": 3059
       },
       "grants": {
         "meta_coins": 4800,
@@ -13300,9 +15240,9 @@
           "name": "동전",
           "amount": 4800,
           "delta": {
-            "amount": 600,
-            "percent": 14.29,
-            "previous": 4200
+            "amount": 300,
+            "percent": 6.67,
+            "previous": 4500
           }
         },
         {
@@ -13310,9 +15250,9 @@
           "name": "치적",
           "amount": 1250,
           "delta": {
-            "amount": 150,
-            "percent": 13.64,
-            "previous": 1100
+            "amount": 75,
+            "percent": 6.38,
+            "previous": 1175
           }
         },
         {
@@ -13320,9 +15260,9 @@
           "name": "보석",
           "amount": 145,
           "delta": {
-            "amount": 15,
-            "percent": 11.54,
-            "previous": 130
+            "amount": 7,
+            "percent": 5.07,
+            "previous": 138
           }
         },
         {
@@ -13330,9 +15270,9 @@
           "name": "영지 자재",
           "amount": 450,
           "delta": {
-            "amount": 70,
-            "percent": 18.42,
-            "previous": 380
+            "amount": 35,
+            "percent": 8.43,
+            "previous": 415
           }
         },
         {
@@ -13349,10 +15289,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_seven_yizhou.json",
       "board_path": "data/boards/chapter_seven_yizhou.json",
       "difficulty": {
-        "hp": 5.94902,
+        "hp": 3.946667,
         "attack": 1.4,
-        "boss_hp": 7.254902,
-        "boss_attack": 1.239216,
+        "boss_hp": 6.166667,
+        "boss_attack": 1.053333,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.315789,
@@ -13617,7 +15557,10 @@
           "command": 10,
           "guard": 10
         },
-        "boss_hp_budget": 3700,
+        "boss_hp_budget": 3145,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 25,
           "max_hp": 108,
@@ -13625,13 +15568,18 @@
         },
         "total_merit_cost": 12405,
         "next_upgrade_cost": 1100,
-        "prior_first_clear_merit": 10800,
-        "first_clear_affordable_upgrades": 33,
-        "extra_merit": 1605,
+        "prior_first_clear_merit": 12860,
+        "first_clear_affordable_upgrades": 35,
+        "extra_merit": 0,
         "training_cycles": [
-          101,
-          67,
-          51
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -13712,9 +15660,623 @@
       }
     },
     {
+      "id": "chapter_seven_hefei",
+      "number": 25,
+      "title": "7-4 합비·소요진",
+      "chapter": "제7장",
+      "board_type": "pokemon",
+      "status": "신규 전용 지형·적·보스 연결 · Godot 화면/진행·복원·정산 검증 · 역사 사건 적용",
+      "concept": "합비의 성문에서 위군이 밀려나옵니다. 후위와 다리를 잇는 퇴로를 확보하세요. 장료의 추격대를 뚫고 부대를 귀환시키세요.",
+      "objective": "포위망과 소요진의 다리를 돌파하세요.",
+      "boss_tips": "동시에 등장하는 적.\n\n각 적은 별도 체력을 갖고 차례로 공격합니다. 기본 광역으로 여러 대상을 함께 공격할 수 있습니다.",
+      "combat_concept": "다수 적 · 화공 광역",
+      "chapter_final": false,
+      "new_map_ready": true,
+      "encounters": [
+        {
+          "id": "hefei_soldier",
+          "name": "합비 선봉병",
+          "boss": false,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "hefei_soldier_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 91,
+                  "attack": 24,
+                  "defense": 0
+                },
+                {
+                  "id": "hefei_soldier_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 91,
+                  "attack": 24,
+                  "defense": 0
+                },
+                {
+                  "id": "hefei_soldier",
+                  "name": "합비 선봉병",
+                  "hp": 87,
+                  "attack": 24,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 269,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 269,
+          "spawn_count": 3,
+          "gold": 20,
+          "xp": 100
+        },
+        {
+          "id": "hefei_guard",
+          "name": "소요진 추격병",
+          "boss": false,
+          "elite": false,
+          "enhanced": true,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "hefei_guard_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 130,
+                  "attack": 25,
+                  "defense": 0
+                },
+                {
+                  "id": "hefei_guard_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 130,
+                  "attack": 25,
+                  "defense": 0
+                },
+                {
+                  "id": "hefei_guard",
+                  "name": "소요진 추격병",
+                  "hp": 126,
+                  "attack": 25,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 386,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 386,
+          "spawn_count": 3,
+          "gold": 32,
+          "xp": 100
+        },
+        {
+          "id": "hefei_captain",
+          "name": "합비 수비대장",
+          "boss": false,
+          "elite": true,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "hefei_captain_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 170,
+                  "attack": 27,
+                  "defense": 0
+                },
+                {
+                  "id": "hefei_captain_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 170,
+                  "attack": 27,
+                  "defense": 0
+                },
+                {
+                  "id": "hefei_captain",
+                  "name": "합비 수비대장",
+                  "hp": 170,
+                  "attack": 27,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 510,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 510,
+          "spawn_count": 3,
+          "gold": 45,
+          "xp": 100
+        },
+        {
+          "id": "zhang_liao",
+          "name": "장료",
+          "boss": true,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "동시에 등장하는 적",
+              "actors": [
+                {
+                  "id": "zhang_liao_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 506,
+                  "attack": 26,
+                  "defense": 0
+                },
+                {
+                  "id": "zhang_liao_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 506,
+                  "attack": 26,
+                  "defense": 0
+                },
+                {
+                  "id": "zhang_liao",
+                  "name": "장료",
+                  "hp": 506,
+                  "attack": 26,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 1518,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            },
+            {
+              "name": "장료의 결전",
+              "actors": [
+                {
+                  "id": "zhang_liao_guard_1",
+                  "name": "좌익 호위병",
+                  "hp": 567,
+                  "attack": 27,
+                  "defense": 0
+                },
+                {
+                  "id": "zhang_liao_guard_2",
+                  "name": "우익 호위병",
+                  "hp": 567,
+                  "attack": 27,
+                  "defense": 0
+                },
+                {
+                  "id": "zhang_liao",
+                  "name": "장료",
+                  "hp": 567,
+                  "attack": 27,
+                  "defense": 0
+                }
+              ],
+              "hp_total": 1701,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 3219,
+          "spawn_count": 6,
+          "gold": 100,
+          "xp": 0
+        }
+      ],
+      "boss_hp": 3219,
+      "boss_delta": {
+        "amount": 75,
+        "percent": 2.39,
+        "previous": 3144
+      },
+      "grants": {
+        "meta_coins": 5100,
+        "territory_merit": 1325,
+        "premium_gems": 152,
+        "territory_material": 485,
+        "recruit_ticket": 1
+      },
+      "rewards": [
+        {
+          "id": "meta_coins",
+          "name": "동전",
+          "amount": 5100,
+          "delta": {
+            "amount": 300,
+            "percent": 6.25,
+            "previous": 4800
+          }
+        },
+        {
+          "id": "territory_merit",
+          "name": "치적",
+          "amount": 1325,
+          "delta": {
+            "amount": 75,
+            "percent": 6.0,
+            "previous": 1250
+          }
+        },
+        {
+          "id": "premium_gems",
+          "name": "보석",
+          "amount": 152,
+          "delta": {
+            "amount": 7,
+            "percent": 4.83,
+            "previous": 145
+          }
+        },
+        {
+          "id": "territory_material",
+          "name": "영지 자재",
+          "amount": 485,
+          "delta": {
+            "amount": 35,
+            "percent": 7.78,
+            "previous": 450
+          }
+        },
+        {
+          "id": "recruit_ticket",
+          "name": "일반 등용패",
+          "amount": 1,
+          "delta": {
+            "amount": 0,
+            "percent": 0.0,
+            "previous": 1
+          }
+        }
+      ],
+      "content_path": "data/tutorial/attack_rotation/chapter_seven_hefei.json",
+      "board_path": "data/boards/chapter_seven_hefei.json",
+      "difficulty": {
+        "hp": 3.946667,
+        "attack": 1.4,
+        "boss_hp": 6.166667,
+        "boss_attack": 1.053333,
+        "tutorial_safety": false,
+        "stat_scale": {
+          "hp": 1.315789,
+          "attack_offset": 10
+        }
+      },
+      "ruler": {
+        "id": "liu_bei",
+        "display_name": "유비",
+        "max_hp": 48,
+        "attack": 4,
+        "starting_gold": 60,
+        "starting_level": 1,
+        "max_level": 16,
+        "max_owned_generals": 15,
+        "starting_experience": 0,
+        "experience_to_next_level": 100
+      },
+      "events": [
+        {
+          "id": "hefei_camp",
+          "type": "start_rest",
+          "title": "합비·소요진 야영지",
+          "description": "전열을 정비하고 다음 진군을 준비합니다.",
+          "default_option_id": "rest_recover",
+          "options": [
+            {
+              "id": "rest_recover",
+              "label": "부상병을 치료한다",
+              "description": "체력을 28 회복합니다.",
+              "cost": 0,
+              "tone": "heal",
+              "effect": {
+                "heal": 28
+              }
+            },
+            {
+              "id": "train_general",
+              "label": "장수를 훈련한다",
+              "description": "보유 장수의 원정 레벨을 1 올립니다. 최대 3레벨.",
+              "cost": 0,
+              "tone": "power",
+              "effect": {
+                "open_upgrade": true
+              }
+            },
+            {
+              "id": "leave_rest",
+              "label": "바로 진군한다",
+              "description": "아무 효과 없이 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {}
+            }
+          ]
+        },
+        {
+          "id": "hefei_market",
+          "type": "shop",
+          "title": "합비·소요진 보급대",
+          "description": "원정에서 모은 금으로 회복과 전력을 보충합니다.",
+          "default_option_id": "leave_shop",
+          "options": [
+            {
+              "id": "buy_medicine",
+              "label": "약재 구매",
+              "description": "체력을 28 회복합니다.",
+              "cost": 20,
+              "tone": "heal",
+              "effect": {
+                "heal": 28
+              }
+            },
+            {
+              "id": "buy_field_rations",
+              "label": "군량 보강",
+              "description": "최대 체력과 현재 체력이 3 증가합니다.",
+              "cost": 35,
+              "tone": "heal",
+              "effect": {
+                "max_hp": 3
+              }
+            },
+            {
+              "id": "sharpen_blades",
+              "label": "무기 연마",
+              "description": "이번 원정에서 유비의 공격력이 1 증가합니다.",
+              "cost": 55,
+              "tone": "power",
+              "effect": {
+                "attack": 1
+              }
+            },
+            {
+              "id": "reinforce_armor",
+              "label": "갑옷 보강",
+              "description": "이번 원정에서 유비의 방어력이 1 증가합니다.",
+              "cost": 45,
+              "tone": "safe",
+              "effect": {
+                "defense": 1
+              }
+            },
+            {
+              "id": "hire_wandering_general",
+              "label": "장수 고용",
+              "description": "이번에 정해진 한 등급의 장수 3명 중 한 명을 고용합니다.",
+              "cost": 70,
+              "tone": "power",
+              "effect": {
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "leave_shop",
+              "label": "나가기",
+              "description": "구매를 마치고 남은 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "leave_shop": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "hefei_rescue",
+          "type": "unknown",
+          "title": "산길의 의병",
+          "description": "합비·소요진의 진군로에 아군이 고립됐습니다.\n위험을 감수해 합류시키거나 안전한 길을 열어주세요.",
+          "image_id": "trapped_officer",
+          "default_option_id": "open_escape_route",
+          "options": [
+            {
+              "id": "rescue_guard",
+              "label": "호위대를 구출한다",
+              "description": "체력12을 잃고 보유 장수 후보를 영입하거나 강화합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 12,
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "open_escape_route",
+              "label": "안전한 길로 안내한다",
+              "description": "체력을11 회복합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "heal": 11
+              }
+            }
+          ]
+        },
+        {
+          "id": "hefei_supplies",
+          "type": "unknown",
+          "title": "험로 군량 수레",
+          "description": "합비·소요진의 보급로에서 남은 군량을 찾았습니다.\n당장 쓸 자금과 다음 휴식의 보급을 고르세요.",
+          "image_id": "hidden_storehouse",
+          "default_option_id": "send_rations",
+          "options": [
+            {
+              "id": "salvage_supplies",
+              "label": "당장 쓸 물자를 챙긴다",
+              "description": "원정 금30을 얻습니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "gold": 30
+              }
+            },
+            {
+              "id": "send_rations",
+              "label": "피난 진영으로 군량을 보낸다",
+              "description": "다음 휴식의 회복량이17 증가합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "camp_supply",
+                  "amount": 17
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "hefei_armory",
+          "type": "unknown",
+          "title": "관문 무기고",
+          "description": "합비·소요진의 무기를 직접 운반하려면 위험을 감수해야 합니다.\n당장 쓸 무장과 다음 보급대의 할인을 비교하세요.",
+          "image_id": "burned_granary",
+          "default_option_id": "mark_storehouse",
+          "options": [
+            {
+              "id": "carry_weapons",
+              "label": "무기를 직접 운반한다",
+              "description": "체력11을 잃고 이번 원정 공격력이1 증가합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 11,
+                "attack": 1
+              }
+            },
+            {
+              "id": "mark_storehouse",
+              "label": "보급 상인에게 위치를 알린다",
+              "description": "다음 상점 구매에서 금20을 할인받습니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "shop_discount",
+                  "amount": 20
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "hefei_scout",
+          "type": "unknown",
+          "title": "매복의 흔적",
+          "description": "산길 진군을 준비하는 적을 발견했습니다.\n직접 맞서 전투 보상을 얻거나 다음 적을 정찰하세요.",
+          "image_id": "night_watch",
+          "default_option_id": "read_pursuit",
+          "options": [
+            {
+              "id": "hold_pursuit",
+              "label": "수비대를 돌파한다",
+              "description": "수비대와 전투합니다. 승리하면 정상 전투 보상을 받습니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "start_encounter": "hefei_soldier"
+              }
+            },
+            {
+              "id": "read_pursuit",
+              "label": "추격 방향을 읽고 우회한다",
+              "description": "다음 전투의 적 일반 공격력을2 낮춥니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "scout",
+                  "amount": 2
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "growth": {
+        "total_upgrades": 36,
+        "axes": {
+          "might": 16,
+          "command": 10,
+          "guard": 10
+        },
+        "boss_hp_budget": 3234,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
+        "stats": {
+          "attack": 26,
+          "max_hp": 108,
+          "defense": 20
+        },
+        "total_merit_cost": 13505,
+        "next_upgrade_cost": 1166,
+        "prior_first_clear_merit": 14110,
+        "first_clear_affordable_upgrades": 36,
+        "extra_merit": 0,
+        "training_cycles": [
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
+        ],
+        "chapter_start": false
+      },
+      "balance_samples": null,
+      "study_current": false,
+      "encounter_plan": {
+        "kind": "field",
+        "map_id": "hefei_xiaoyao",
+        "note": "풀숲 진입/조우 뒤 성공 이동3~5칸 보호, 이후 적8%·사건4%/유효 판정. 연결된 풀숲 하나당 적2·사건1 상한. 수비대1+최종보스1 필수, 지도/도하/화살3개 경계 사건. 선택 이동·되돌아가기 때문에 실플레이 평균은 미측정. 상한은 예상 평균이 아님. 보물 상자마다 원정 금15·체력5(최대HP 내 회복).",
+        "chests": 4,
+        "event_limit": 7,
+        "gates": 3,
+        "grass_regions": 7,
+        "size": [
+          64,
+          58
+        ],
+        "wild_limit": 14,
+        "bounds": {
+          "battles": [
+            2,
+            16
+          ],
+          "events": [
+            3,
+            10
+          ],
+          "enemies": [
+            9,
+            51
+          ],
+          "gold": [
+            145,
+            425
+          ]
+        }
+      }
+    },
+    {
       "id": "chapter_seven_hanzhong",
-      "number": 22,
-      "title": "7-3 한중",
+      "number": 26,
+      "title": "7-5 한중",
       "chapter": "제7장",
       "board_type": "monopoly",
       "status": "전용 지도 · 신규 발급/복원·사건/전투/정산 연결 · 기발급 순환판 보존",
@@ -13738,18 +16300,18 @@
                 {
                   "id": "hanzhong_soldier",
                   "name": "한중 수비병",
-                  "hp": 417,
+                  "hp": 276,
                   "attack": 24,
                   "defense": 1
                 }
               ],
-              "hp_total": 417,
+              "hp_total": 276,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 417,
+          "hp_total": 276,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -13767,18 +16329,18 @@
                 {
                   "id": "hanzhong_guard",
                   "name": "한중 정예병",
-                  "hp": 601,
+                  "hp": 399,
                   "attack": 25,
                   "defense": 1
                 }
               ],
-              "hp_total": 601,
+              "hp_total": 399,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 601,
+          "hp_total": 399,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -13796,18 +16358,18 @@
                 {
                   "id": "hanzhong_captain",
                   "name": "한중 수비대장",
-                  "hp": 791,
+                  "hp": 525,
                   "attack": 27,
                   "defense": 1
                 }
               ],
-              "hp_total": 791,
+              "hp_total": 525,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 791,
+          "hp_total": 525,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -13825,12 +16387,12 @@
                 {
                   "id": "xiahou_yuan",
                   "name": "하후연",
-                  "hp": 1846,
-                  "attack": 31,
+                  "hp": 1569,
+                  "attack": 26,
                   "defense": 1
                 }
               ],
-              "hp_total": 1846,
+              "hp_total": 1569,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -13841,28 +16403,28 @@
                 {
                   "id": "xiahou_yuan",
                   "name": "하후연",
-                  "hp": 2064,
-                  "attack": 32,
+                  "hp": 1755,
+                  "attack": 27,
                   "defense": 1
                 }
               ],
-              "hp_total": 2064,
+              "hp_total": 1755,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 3910,
+          "hp_total": 3324,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 3910,
+      "boss_hp": 3324,
       "boss_delta": {
-        "amount": 211,
-        "percent": 5.7,
-        "previous": 3699
+        "amount": 105,
+        "percent": 3.26,
+        "previous": 3219
       },
       "grants": {
         "meta_coins": 5400,
@@ -13877,9 +16439,9 @@
           "name": "동전",
           "amount": 5400,
           "delta": {
-            "amount": 600,
-            "percent": 12.5,
-            "previous": 4800
+            "amount": 300,
+            "percent": 5.88,
+            "previous": 5100
           }
         },
         {
@@ -13887,9 +16449,9 @@
           "name": "치적",
           "amount": 1400,
           "delta": {
-            "amount": 150,
-            "percent": 12.0,
-            "previous": 1250
+            "amount": 75,
+            "percent": 5.66,
+            "previous": 1325
           }
         },
         {
@@ -13897,9 +16459,9 @@
           "name": "보석",
           "amount": 160,
           "delta": {
-            "amount": 15,
-            "percent": 10.34,
-            "previous": 145
+            "amount": 8,
+            "percent": 5.26,
+            "previous": 152
           }
         },
         {
@@ -13907,9 +16469,9 @@
           "name": "영지 자재",
           "amount": 520,
           "delta": {
-            "amount": 70,
-            "percent": 15.56,
-            "previous": 450
+            "amount": 35,
+            "percent": 7.22,
+            "previous": 485
           }
         },
         {
@@ -13926,10 +16488,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_seven_hanzhong.json",
       "board_path": "data/boards/chapter_seven_hanzhong.json",
       "difficulty": {
-        "hp": 5.273355,
+        "hp": 3.498947,
         "attack": 1.405,
-        "boss_hp": 6.430921,
-        "boss_attack": 1.239216,
+        "boss_hp": 5.467105,
+        "boss_attack": 1.053333,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.3,
@@ -14194,7 +16756,10 @@
           "command": 10,
           "guard": 10
         },
-        "boss_hp_budget": 3910,
+        "boss_hp_budget": 3324,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 26,
           "max_hp": 108,
@@ -14202,13 +16767,18 @@
         },
         "total_merit_cost": 13505,
         "next_upgrade_cost": 1166,
-        "prior_first_clear_merit": 12050,
-        "first_clear_affordable_upgrades": 34,
-        "extra_merit": 1455,
+        "prior_first_clear_merit": 15435,
+        "first_clear_affordable_upgrades": 37,
+        "extra_merit": 0,
         "training_cycles": [
-          91,
-          61,
-          46
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -14273,8 +16843,8 @@
     },
     {
       "id": "chapter_seven_fancheng_jingzhou",
-      "number": 23,
-      "title": "7-4 번성·형주",
+      "number": 27,
+      "title": "7-6 번성·형주",
       "chapter": "제7장",
       "board_type": "pokemon",
       "status": "범람지/제방/수문 · 본편 발급·저장·사건·전투·정산 연결",
@@ -14298,18 +16868,18 @@
                 {
                   "id": "fancheng_jingzhou_soldier",
                   "name": "번성·형주 수비병",
-                  "hp": 441,
+                  "hp": 292,
                   "attack": 18,
                   "defense": 0
                 }
               ],
-              "hp_total": 441,
+              "hp_total": 292,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 441,
+          "hp_total": 292,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -14327,18 +16897,18 @@
                 {
                   "id": "fancheng_jingzhou_guard",
                   "name": "번성·형주 정예병",
-                  "hp": 642,
+                  "hp": 426,
                   "attack": 18,
                   "defense": 0
                 }
               ],
-              "hp_total": 642,
+              "hp_total": 426,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 642,
+          "hp_total": 426,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -14356,18 +16926,18 @@
                 {
                   "id": "fancheng_jingzhou_captain",
                   "name": "번성·형주 수비대장",
-                  "hp": 837,
+                  "hp": 555,
                   "attack": 18,
                   "defense": 0
                 }
               ],
-              "hp_total": 837,
+              "hp_total": 555,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 837,
+          "hp_total": 555,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -14385,12 +16955,12 @@
                 {
                   "id": "lu_meng",
                   "name": "여몽",
-                  "hp": 1950,
-                  "attack": 17,
+                  "hp": 1657,
+                  "attack": 15,
                   "defense": 0
                 }
               ],
-              "hp_total": 1950,
+              "hp_total": 1657,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
@@ -14401,28 +16971,28 @@
                 {
                   "id": "lu_meng",
                   "name": "여몽",
-                  "hp": 2180,
-                  "attack": 19,
+                  "hp": 1853,
+                  "attack": 16,
                   "defense": 0
                 }
               ],
-              "hp_total": 2180,
+              "hp_total": 1853,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 4130,
+          "hp_total": 3510,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 4130,
+      "boss_hp": 3510,
       "boss_delta": {
-        "amount": 220,
-        "percent": 5.63,
-        "previous": 3910
+        "amount": 186,
+        "percent": 5.6,
+        "previous": 3324
       },
       "grants": {
         "meta_coins": 6200,
@@ -14486,10 +17056,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_seven_fancheng_jingzhou.json",
       "board_path": "data/boards/chapter_seven_fancheng_jingzhou.json",
       "difficulty": {
-        "hp": 6.294796,
+        "hp": 4.175465,
         "attack": 1.41,
-        "boss_hp": 7.67658,
-        "boss_attack": 1.16,
+        "boss_hp": 6.524164,
+        "boss_attack": 1.0,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.3,
@@ -14754,7 +17324,10 @@
           "command": 11,
           "guard": 10
         },
-        "boss_hp_budget": 4130,
+        "boss_hp_budget": 3510,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 26,
           "max_hp": 114,
@@ -14762,13 +17335,18 @@
         },
         "total_merit_cost": 14671,
         "next_upgrade_cost": 1234,
-        "prior_first_clear_merit": 13450,
-        "first_clear_affordable_upgrades": 35,
-        "extra_merit": 1221,
+        "prior_first_clear_merit": 16835,
+        "first_clear_affordable_upgrades": 38,
+        "extra_merit": 0,
         "training_cycles": [
-          77,
-          51,
-          39
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -14809,8 +17387,8 @@
     },
     {
       "id": "chapter_seven_yiling",
-      "number": 24,
-      "title": "7-5 이릉",
+      "number": 28,
+      "title": "7-7 이릉",
       "chapter": "제7장",
       "board_type": "slay",
       "status": "숲/군영/강변 전용 지도/시작 카메라 제작 · 실제 Godot 검증 · 외형 검토",
@@ -14834,18 +17412,18 @@
                 {
                   "id": "yiling_soldier",
                   "name": "이릉 수비병",
-                  "hp": 465,
+                  "hp": 309,
                   "attack": 25,
                   "defense": 0
                 }
               ],
-              "hp_total": 465,
+              "hp_total": 309,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 465,
+          "hp_total": 309,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -14863,18 +17441,18 @@
                 {
                   "id": "yiling_guard",
                   "name": "이릉 정예병",
-                  "hp": 672,
+                  "hp": 446,
                   "attack": 28,
                   "defense": 0
                 }
               ],
-              "hp_total": 672,
+              "hp_total": 446,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 672,
+          "hp_total": 446,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -14892,18 +17470,18 @@
                 {
                   "id": "yiling_captain",
                   "name": "이릉 수비대장",
-                  "hp": 886,
+                  "hp": 588,
                   "attack": 28,
                   "defense": 0
                 }
               ],
-              "hp_total": 886,
+              "hp_total": 588,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 886,
+          "hp_total": 588,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -14921,12 +17499,12 @@
                 {
                   "id": "lu_xun",
                   "name": "육손",
-                  "hp": 2058,
-                  "attack": 32,
+                  "hp": 1749,
+                  "attack": 27,
                   "defense": 0
                 }
               ],
-              "hp_total": 2058,
+              "hp_total": 1749,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -14937,28 +17515,28 @@
                 {
                   "id": "lu_xun",
                   "name": "육손",
-                  "hp": 2302,
-                  "attack": 33,
+                  "hp": 1957,
+                  "attack": 28,
                   "defense": 0
                 }
               ],
-              "hp_total": 2302,
+              "hp_total": 1957,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 4360,
+          "hp_total": 3706,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 4360,
+      "boss_hp": 3706,
       "boss_delta": {
-        "amount": 230,
-        "percent": 5.57,
-        "previous": 4130
+        "amount": 196,
+        "percent": 5.58,
+        "previous": 3510
       },
       "grants": {
         "meta_coins": 7600,
@@ -15033,10 +17611,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_seven_yiling.json",
       "board_path": "data/boards/chapter_seven_yiling.json",
       "difficulty": {
-        "hp": 6.465099,
+        "hp": 4.289042,
         "attack": 1.415,
-        "boss_hp": 7.884268,
-        "boss_attack": 1.192727,
+        "boss_hp": 6.701627,
+        "boss_attack": 1.013818,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.285714,
@@ -15301,7 +17879,10 @@
           "command": 11,
           "guard": 10
         },
-        "boss_hp_budget": 4360,
+        "boss_hp_budget": 3706,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 27,
           "max_hp": 114,
@@ -15309,13 +17890,18 @@
         },
         "total_merit_cost": 15905,
         "next_upgrade_cost": 1304,
-        "prior_first_clear_merit": 15050,
-        "first_clear_affordable_upgrades": 37,
-        "extra_merit": 855,
+        "prior_first_clear_merit": 18435,
+        "first_clear_affordable_upgrades": 39,
+        "extra_merit": 0,
         "training_cycles": [
-          54,
-          36,
-          27
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -15397,7 +17983,7 @@
     },
     {
       "id": "chapter_eight_nanzhong",
-      "number": 25,
+      "number": 29,
       "title": "8-1 남중",
       "chapter": "제8장",
       "board_type": "monopoly",
@@ -15422,32 +18008,32 @@
                 {
                   "id": "nanzhong_soldier_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 199,
+                  "hp": 132,
                   "attack": 28,
                   "defense": 0
                 },
                 {
                   "id": "nanzhong_soldier_guard_2",
                   "name": "우익 호위병",
-                  "hp": 199,
+                  "hp": 132,
                   "attack": 28,
                   "defense": 0
                 },
                 {
                   "id": "nanzhong_soldier",
                   "name": "남중 수비병",
-                  "hp": 199,
+                  "hp": 132,
                   "attack": 28,
                   "defense": 0
                 }
               ],
-              "hp_total": 597,
+              "hp_total": 396,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 597,
+          "hp_total": 396,
           "spawn_count": 3,
           "gold": 20,
           "xp": 100
@@ -15465,32 +18051,32 @@
                 {
                   "id": "nanzhong_guard_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 286,
+                  "hp": 190,
                   "attack": 31,
                   "defense": 0
                 },
                 {
                   "id": "nanzhong_guard_guard_2",
                   "name": "우익 호위병",
-                  "hp": 286,
+                  "hp": 190,
                   "attack": 31,
                   "defense": 0
                 },
                 {
                   "id": "nanzhong_guard",
                   "name": "남중 정예병",
-                  "hp": 286,
+                  "hp": 190,
                   "attack": 31,
                   "defense": 0
                 }
               ],
-              "hp_total": 858,
+              "hp_total": 570,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 858,
+          "hp_total": 570,
           "spawn_count": 3,
           "gold": 32,
           "xp": 100
@@ -15508,32 +18094,32 @@
                 {
                   "id": "nanzhong_captain_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 374,
+                  "hp": 248,
                   "attack": 31,
                   "defense": 0
                 },
                 {
                   "id": "nanzhong_captain_guard_2",
                   "name": "우익 호위병",
-                  "hp": 374,
+                  "hp": 248,
                   "attack": 31,
                   "defense": 0
                 },
                 {
                   "id": "nanzhong_captain",
                   "name": "남중 수비대장",
-                  "hp": 374,
+                  "hp": 248,
                   "attack": 31,
                   "defense": 0
                 }
               ],
-              "hp_total": 1122,
+              "hp_total": 744,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1122,
+          "hp_total": 744,
           "spawn_count": 3,
           "gold": 45,
           "xp": 100
@@ -15551,26 +18137,26 @@
                 {
                   "id": "meng_huo_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 863,
-                  "attack": 34,
+                  "hp": 734,
+                  "attack": 29,
                   "defense": 0
                 },
                 {
                   "id": "meng_huo_guard_2",
                   "name": "우익 호위병",
-                  "hp": 863,
-                  "attack": 34,
+                  "hp": 734,
+                  "attack": 29,
                   "defense": 0
                 },
                 {
                   "id": "meng_huo",
                   "name": "맹획",
-                  "hp": 863,
-                  "attack": 34,
+                  "hp": 734,
+                  "attack": 29,
                   "defense": 0
                 }
               ],
-              "hp_total": 2589,
+              "hp_total": 2202,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -15581,42 +18167,42 @@
                 {
                   "id": "meng_huo_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 970,
-                  "attack": 36,
+                  "hp": 825,
+                  "attack": 30,
                   "defense": 0
                 },
                 {
                   "id": "meng_huo_guard_2",
                   "name": "우익 호위병",
-                  "hp": 970,
-                  "attack": 36,
+                  "hp": 825,
+                  "attack": 30,
                   "defense": 0
                 },
                 {
                   "id": "meng_huo",
                   "name": "맹획",
-                  "hp": 970,
-                  "attack": 36,
+                  "hp": 825,
+                  "attack": 30,
                   "defense": 0
                 }
               ],
-              "hp_total": 2910,
+              "hp_total": 2475,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 5499,
+          "hp_total": 4677,
           "spawn_count": 6,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 5499,
+      "boss_hp": 4677,
       "boss_delta": {
-        "amount": 1139,
-        "percent": 26.12,
-        "previous": 4360
+        "amount": 971,
+        "percent": 26.2,
+        "previous": 3706
       },
       "grants": {
         "meta_coins": 6500,
@@ -15690,10 +18276,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_eight_nanzhong.json",
       "board_path": "data/boards/chapter_eight_nanzhong.json",
       "difficulty": {
-        "hp": 7.954145,
+        "hp": 5.276896,
         "attack": 1.455,
-        "boss_hp": 9.700176,
-        "boss_attack": 1.22807,
+        "boss_hp": 8.24515,
+        "boss_attack": 1.04386,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.285714,
@@ -15958,7 +18544,10 @@
           "command": 12,
           "guard": 11
         },
-        "boss_hp_budget": 5500,
+        "boss_hp_budget": 4675,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 27,
           "max_hp": 120,
@@ -15966,13 +18555,18 @@
         },
         "total_merit_cost": 18585,
         "next_upgrade_cost": 1450,
-        "prior_first_clear_merit": 17250,
-        "first_clear_affordable_upgrades": 39,
-        "extra_merit": 1335,
+        "prior_first_clear_merit": 20635,
+        "first_clear_affordable_upgrades": 41,
+        "extra_merit": 0,
         "training_cycles": [
-          84,
-          56,
-          42
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": true
       },
@@ -16023,7 +18617,7 @@
     },
     {
       "id": "chapter_eight_jieting",
-      "number": 26,
+      "number": 30,
       "title": "8-2 가정",
       "chapter": "제8장",
       "board_type": "pokemon",
@@ -16048,18 +18642,18 @@
                 {
                   "id": "jieting_soldier",
                   "name": "가정 수비병",
-                  "hp": 619,
-                  "attack": 29,
+                  "hp": 308,
+                  "attack": 25,
                   "defense": 1
                 }
               ],
-              "hp_total": 619,
+              "hp_total": 308,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 619,
+          "hp_total": 308,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -16077,18 +18671,18 @@
                 {
                   "id": "jieting_guard",
                   "name": "가정 정예병",
-                  "hp": 901,
-                  "attack": 31,
+                  "hp": 448,
+                  "attack": 26,
                   "defense": 1
                 }
               ],
-              "hp_total": 901,
+              "hp_total": 448,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 901,
+          "hp_total": 448,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -16106,18 +18700,18 @@
                 {
                   "id": "jieting_captain",
                   "name": "가정 수비대장",
-                  "hp": 1182,
-                  "attack": 32,
+                  "hp": 588,
+                  "attack": 27,
                   "defense": 1
                 }
               ],
-              "hp_total": 1182,
+              "hp_total": 588,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1182,
+          "hp_total": 588,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -16135,12 +18729,12 @@
                 {
                   "id": "zhang_he",
                   "name": "장합",
-                  "hp": 2737,
-                  "attack": 34,
+                  "hp": 2326,
+                  "attack": 26,
                   "defense": 1
                 }
               ],
-              "hp_total": 2737,
+              "hp_total": 2326,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -16151,28 +18745,28 @@
                 {
                   "id": "zhang_he",
                   "name": "장합",
-                  "hp": 3063,
-                  "attack": 36,
+                  "hp": 2604,
+                  "attack": 27,
                   "defense": 1
                 }
               ],
-              "hp_total": 3063,
+              "hp_total": 2604,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 5800,
+          "hp_total": 4930,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 5800,
+      "boss_hp": 4930,
       "boss_delta": {
-        "amount": 301,
-        "percent": 5.47,
-        "previous": 5499
+        "amount": 253,
+        "percent": 5.41,
+        "previous": 4677
       },
       "grants": {
         "meta_coins": 7300,
@@ -16236,10 +18830,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_eight_jieting.json",
       "board_path": "data/boards/chapter_eight_jieting.json",
       "difficulty": {
-        "hp": 7.035503,
-        "attack": 1.46,
-        "boss_hp": 8.579882,
-        "boss_attack": 1.186441,
+        "hp": 3.500592,
+        "attack": 1.241,
+        "boss_hp": 7.292899,
+        "boss_attack": 0.9,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.272727,
@@ -16504,7 +19098,11 @@
           "command": 12,
           "guard": 11
         },
-        "boss_hp_budget": 5800,
+        "boss_hp_budget": 4930,
+        "regular_hp_share": 0.48,
+        "boss_pressure_scale": 0.75,
+        "boss_attack_floor": 0.9,
+        "regular_pressure_scale": 0.85,
         "stats": {
           "attack": 28,
           "max_hp": 120,
@@ -16512,13 +19110,18 @@
         },
         "total_merit_cost": 20035,
         "next_upgrade_cost": 1526,
-        "prior_first_clear_merit": 19050,
-        "first_clear_affordable_upgrades": 40,
-        "extra_merit": 985,
+        "prior_first_clear_merit": 22435,
+        "first_clear_affordable_upgrades": 42,
+        "extra_merit": 0,
         "training_cycles": [
-          62,
-          42,
-          31
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -16558,9 +19161,585 @@
       }
     },
     {
+      "id": "chapter_eight_shiting",
+      "number": 31,
+      "title": "8-3 석정",
+      "chapter": "제8장",
+      "board_type": "monopoly",
+      "status": "신규 전용 지형·적·보스 연결 · Godot 화면/진행·복원·정산 검증 · 역사 사건 적용",
+      "concept": "거짓 항복에 이끌린 위군이 석정으로 진입합니다. 숲길의 분기를 지나 본대와 양익을 합류시키세요. 조휴의 지휘부를 돌파해 전과를 지키세요.",
+      "objective": "석정의 숲길에서 조휴군의 진형을 무너뜨리세요.",
+      "boss_tips": "정예군의 높은 기본 전력.\n\n특정 계열의 약점보다 전체 공격력·체력·방어력이 중요합니다. 앞 전장의 보상으로 성장을 점검하세요.",
+      "combat_concept": "높은 기본 전력 · 성장 점검",
+      "chapter_final": false,
+      "new_map_ready": true,
+      "encounters": [
+        {
+          "id": "shiting_soldier",
+          "name": "석정 위군 창병",
+          "boss": false,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "정예군의 높은 기본 전력",
+              "actors": [
+                {
+                  "id": "shiting_soldier",
+                  "name": "석정 위군 창병",
+                  "hp": 371,
+                  "attack": 24,
+                  "defense": 1
+                }
+              ],
+              "hp_total": 371,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 371,
+          "spawn_count": 1,
+          "gold": 20,
+          "xp": 100
+        },
+        {
+          "id": "shiting_guard",
+          "name": "위군 중갑병",
+          "boss": false,
+          "elite": false,
+          "enhanced": true,
+          "phases": [
+            {
+              "name": "정예군의 높은 기본 전력",
+              "actors": [
+                {
+                  "id": "shiting_guard",
+                  "name": "위군 중갑병",
+                  "hp": 539,
+                  "attack": 24,
+                  "defense": 1
+                }
+              ],
+              "hp_total": 539,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 539,
+          "spawn_count": 1,
+          "gold": 32,
+          "xp": 100
+        },
+        {
+          "id": "shiting_captain",
+          "name": "협곡 수비대장",
+          "boss": false,
+          "elite": true,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "정예군의 높은 기본 전력",
+              "actors": [
+                {
+                  "id": "shiting_captain",
+                  "name": "협곡 수비대장",
+                  "hp": 707,
+                  "attack": 25,
+                  "defense": 1
+                }
+              ],
+              "hp_total": 707,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 707,
+          "spawn_count": 1,
+          "gold": 45,
+          "xp": 100
+        },
+        {
+          "id": "cao_xiu",
+          "name": "조휴",
+          "boss": true,
+          "elite": false,
+          "enhanced": false,
+          "phases": [
+            {
+              "name": "정예군의 높은 기본 전력",
+              "actors": [
+                {
+                  "id": "cao_xiu",
+                  "name": "조휴",
+                  "hp": 2392,
+                  "attack": 22,
+                  "defense": 1
+                }
+              ],
+              "hp_total": 2392,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            },
+            {
+              "name": "조휴의 결전",
+              "actors": [
+                {
+                  "id": "cao_xiu",
+                  "name": "조휴",
+                  "hp": 2676,
+                  "attack": 23,
+                  "defense": 1
+                }
+              ],
+              "hp_total": 2676,
+              "action_count": 1,
+              "hit_count": 1,
+              "specials": {}
+            }
+          ],
+          "hp_total": 5068,
+          "spawn_count": 2,
+          "gold": 100,
+          "xp": 0
+        }
+      ],
+      "boss_hp": 5068,
+      "boss_delta": {
+        "amount": 138,
+        "percent": 2.8,
+        "previous": 4930
+      },
+      "grants": {
+        "meta_coins": 7750,
+        "territory_merit": 2150,
+        "premium_gems": 210,
+        "territory_material": 875,
+        "recruit_ticket": 1
+      },
+      "rewards": [
+        {
+          "id": "meta_coins",
+          "name": "동전",
+          "amount": 7750,
+          "delta": {
+            "amount": 450,
+            "percent": 6.16,
+            "previous": 7300
+          }
+        },
+        {
+          "id": "territory_merit",
+          "name": "치적",
+          "amount": 2150,
+          "delta": {
+            "amount": 150,
+            "percent": 7.5,
+            "previous": 2000
+          }
+        },
+        {
+          "id": "premium_gems",
+          "name": "보석",
+          "amount": 210,
+          "delta": {
+            "amount": 10,
+            "percent": 5.0,
+            "previous": 200
+          }
+        },
+        {
+          "id": "territory_material",
+          "name": "영지 자재",
+          "amount": 875,
+          "delta": {
+            "amount": 75,
+            "percent": 9.38,
+            "previous": 800
+          }
+        },
+        {
+          "id": "recruit_ticket",
+          "name": "일반 등용패",
+          "amount": 1,
+          "delta": {
+            "amount": 0,
+            "percent": 0.0,
+            "previous": 1
+          }
+        }
+      ],
+      "content_path": "data/tutorial/attack_rotation/chapter_eight_shiting.json",
+      "board_path": "data/boards/chapter_eight_shiting.json",
+      "difficulty": {
+        "hp": 3.500592,
+        "attack": 1.241,
+        "boss_hp": 7.292899,
+        "boss_attack": 0.9,
+        "tutorial_safety": false,
+        "stat_scale": {
+          "hp": 1.272727,
+          "attack_offset": 10
+        }
+      },
+      "ruler": {
+        "id": "liu_bei",
+        "display_name": "유비",
+        "max_hp": 48,
+        "attack": 4,
+        "starting_gold": 60,
+        "starting_level": 1,
+        "max_level": 16,
+        "max_owned_generals": 15,
+        "starting_experience": 0,
+        "experience_to_next_level": 100
+      },
+      "events": [
+        {
+          "id": "shiting_camp",
+          "type": "start_rest",
+          "title": "석정 야영지",
+          "description": "전열을 정비하고 다음 진군을 준비합니다.",
+          "default_option_id": "rest_recover",
+          "options": [
+            {
+              "id": "rest_recover",
+              "label": "부상병을 치료한다",
+              "description": "체력을 30 회복합니다.",
+              "cost": 0,
+              "tone": "heal",
+              "effect": {
+                "heal": 30
+              }
+            },
+            {
+              "id": "train_general",
+              "label": "장수를 훈련한다",
+              "description": "보유 장수의 원정 레벨을 1 올립니다. 최대 3레벨.",
+              "cost": 0,
+              "tone": "power",
+              "effect": {
+                "open_upgrade": true
+              }
+            },
+            {
+              "id": "leave_rest",
+              "label": "바로 진군한다",
+              "description": "아무 효과 없이 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {}
+            }
+          ]
+        },
+        {
+          "id": "shiting_market",
+          "type": "shop",
+          "title": "석정 보급대",
+          "description": "원정에서 모은 금으로 회복과 전력을 보충합니다.",
+          "default_option_id": "leave_shop",
+          "options": [
+            {
+              "id": "buy_medicine",
+              "label": "약재 구매",
+              "description": "체력을 30 회복합니다.",
+              "cost": 20,
+              "tone": "heal",
+              "effect": {
+                "heal": 30
+              }
+            },
+            {
+              "id": "buy_field_rations",
+              "label": "군량 보강",
+              "description": "최대 체력과 현재 체력이 3 증가합니다.",
+              "cost": 35,
+              "tone": "heal",
+              "effect": {
+                "max_hp": 3
+              }
+            },
+            {
+              "id": "sharpen_blades",
+              "label": "무기 연마",
+              "description": "이번 원정에서 유비의 공격력이 1 증가합니다.",
+              "cost": 55,
+              "tone": "power",
+              "effect": {
+                "attack": 1
+              }
+            },
+            {
+              "id": "reinforce_armor",
+              "label": "갑옷 보강",
+              "description": "이번 원정에서 유비의 방어력이 1 증가합니다.",
+              "cost": 45,
+              "tone": "safe",
+              "effect": {
+                "defense": 1
+              }
+            },
+            {
+              "id": "hire_wandering_general",
+              "label": "장수 고용",
+              "description": "이번에 정해진 한 등급의 장수 3명 중 한 명을 고용합니다.",
+              "cost": 70,
+              "tone": "power",
+              "effect": {
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "leave_shop",
+              "label": "나가기",
+              "description": "구매를 마치고 남은 이동을 계속합니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "leave_shop": true
+              }
+            }
+          ]
+        },
+        {
+          "id": "shiting_rescue",
+          "type": "unknown",
+          "title": "고지의 낙오병",
+          "description": "석정의 진군로에 아군이 고립됐습니다.\n위험을 감수해 합류시키거나 안전한 길을 열어주세요.",
+          "image_id": "trapped_officer",
+          "default_option_id": "open_escape_route",
+          "options": [
+            {
+              "id": "rescue_guard",
+              "label": "호위대를 구출한다",
+              "description": "체력13을 잃고 보유 장수 후보를 영입하거나 강화합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 13,
+                "open_recruitment": "basic"
+              }
+            },
+            {
+              "id": "open_escape_route",
+              "label": "안전한 길로 안내한다",
+              "description": "체력을12 회복합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "heal": 12
+              }
+            }
+          ]
+        },
+        {
+          "id": "shiting_supplies",
+          "type": "unknown",
+          "title": "마른 물길 보급",
+          "description": "석정의 보급로에서 남은 군량을 찾았습니다.\n당장 쓸 자금과 다음 휴식의 보급을 고르세요.",
+          "image_id": "hidden_storehouse",
+          "default_option_id": "send_rations",
+          "options": [
+            {
+              "id": "salvage_supplies",
+              "label": "당장 쓸 물자를 챙긴다",
+              "description": "원정 금32을 얻습니다.",
+              "cost": 0,
+              "tone": "neutral",
+              "effect": {
+                "gold": 32
+              }
+            },
+            {
+              "id": "send_rations",
+              "label": "피난 진영으로 군량을 보낸다",
+              "description": "다음 휴식의 회복량이18 증가합니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "camp_supply",
+                  "amount": 18
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "shiting_armory",
+          "type": "unknown",
+          "title": "버려진 방벽",
+          "description": "석정의 무기를 직접 운반하려면 위험을 감수해야 합니다.\n당장 쓸 무장과 다음 보급대의 할인을 비교하세요.",
+          "image_id": "burned_granary",
+          "default_option_id": "mark_storehouse",
+          "options": [
+            {
+              "id": "carry_weapons",
+              "label": "무기를 직접 운반한다",
+              "description": "체력12을 잃고 이번 원정 공격력이1 증가합니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "player_damage": 12,
+                "attack": 1
+              }
+            },
+            {
+              "id": "mark_storehouse",
+              "label": "보급 상인에게 위치를 알린다",
+              "description": "다음 상점 구매에서 금20을 할인받습니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "shop_discount",
+                  "amount": 20
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "shiting_scout",
+          "type": "unknown",
+          "title": "포위군 동향",
+          "description": "고립된 고지을 준비하는 적을 발견했습니다.\n직접 맞서 전투 보상을 얻거나 다음 적을 정찰하세요.",
+          "image_id": "night_watch",
+          "default_option_id": "read_pursuit",
+          "options": [
+            {
+              "id": "hold_pursuit",
+              "label": "수비대를 돌파한다",
+              "description": "수비대와 전투합니다. 승리하면 정상 전투 보상을 받습니다.",
+              "cost": 0,
+              "tone": "risk",
+              "effect": {
+                "start_encounter": "shiting_soldier"
+              }
+            },
+            {
+              "id": "read_pursuit",
+              "label": "추격 방향을 읽고 우회한다",
+              "description": "다음 전투의 적 일반 공격력을2 낮춥니다.",
+              "cost": 0,
+              "tone": "safe",
+              "effect": {
+                "planned_effect": {
+                  "id": "scout",
+                  "amount": 2
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "growth": {
+        "total_upgrades": 42,
+        "axes": {
+          "might": 18,
+          "command": 12,
+          "guard": 12
+        },
+        "boss_hp_budget": 5066,
+        "regular_hp_share": 0.48,
+        "boss_pressure_scale": 0.75,
+        "boss_attack_floor": 0.9,
+        "regular_pressure_scale": 0.85,
+        "stats": {
+          "attack": 28,
+          "max_hp": 120,
+          "defense": 22
+        },
+        "total_merit_cost": 21561,
+        "next_upgrade_cost": 1604,
+        "prior_first_clear_merit": 24435,
+        "first_clear_affordable_upgrades": 43,
+        "extra_merit": 0,
+        "training_cycles": [
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
+        ],
+        "chapter_start": false
+      },
+      "balance_samples": null,
+      "study_current": false,
+      "encounter_plan": {
+        "kind": "monopoly",
+        "map_id": "shiting_routes",
+        "cells": 71,
+        "edges": 72,
+        "rolls": 30,
+        "counts": {
+          "camp": 1,
+          "gate": 2,
+          "shop": 1,
+          "event": 19,
+          "heal": 8,
+          "battle": 25,
+          "loot": 11,
+          "recruit": 4
+        },
+        "profile": "data/boards/layouts/shiting_routes.json",
+        "routes": [
+          {
+            "id": "advance_camp",
+            "steps": 4,
+            "effect": {}
+          },
+          {
+            "id": "western_forest",
+            "steps": 8,
+            "effect": {}
+          },
+          {
+            "id": "left_encirclement",
+            "steps": 20,
+            "effect": {
+              "gold": 30
+            }
+          },
+          {
+            "id": "central_push",
+            "steps": 8,
+            "effect": {
+              "elite": 1,
+              "gold": 20
+            }
+          },
+          {
+            "id": "centre_command",
+            "steps": 4,
+            "effect": {}
+          },
+          {
+            "id": "eastern_valley",
+            "steps": 8,
+            "effect": {}
+          },
+          {
+            "id": "right_supply",
+            "steps": 20,
+            "effect": {
+              "heal": 15
+            }
+          }
+        ],
+        "note": "신규 발급 전용 분기 지도. 최대30회 이동 뒤 최종보스, 장판은 출구 도착 시 조기 결전. 10회 이후 첫 관문/진영에서 중간보스. 진영/상점 통과 정지 뒤 남은 눈을 잇고, 통행료·물때·동풍·호송·투자 만기와 일회 완주 효과를 실제 원정에 적용. 경로 선택/보급에 따라 착지 수가 달라 균등 순환판 밀도를 대입하지 않음. 기발급 순환판은 원래 지도 유지."
+      }
+    },
+    {
       "id": "chapter_eight_chencang",
-      "number": 27,
-      "title": "8-3 진창",
+      "number": 32,
+      "title": "8-4 진창",
       "chapter": "제8장",
       "board_type": "slay",
       "status": "외성/시가지/내성 전용 지도/시작 카메라 제작 · 실제 Godot 검증 · 외형 검토",
@@ -16584,18 +19763,18 @@
                 {
                   "id": "chencang_soldier",
                   "name": "진창 수비병",
-                  "hp": 655,
+                  "hp": 434,
                   "attack": 22,
                   "defense": 0
                 }
               ],
-              "hp_total": 655,
+              "hp_total": 434,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 655,
+          "hp_total": 434,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -16613,18 +19792,18 @@
                 {
                   "id": "chencang_guard",
                   "name": "진창 정예병",
-                  "hp": 948,
+                  "hp": 629,
                   "attack": 22,
                   "defense": 0
                 }
               ],
-              "hp_total": 948,
+              "hp_total": 629,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 948,
+          "hp_total": 629,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -16642,18 +19821,18 @@
                 {
                   "id": "chencang_captain",
                   "name": "진창 수비대장",
-                  "hp": 1242,
+                  "hp": 824,
                   "attack": 22,
                   "defense": 0
                 }
               ],
-              "hp_total": 1242,
+              "hp_total": 824,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1242,
+          "hp_total": 824,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -16671,12 +19850,12 @@
                 {
                   "id": "hao_zhao",
                   "name": "학소",
-                  "hp": 2886,
-                  "attack": 20,
+                  "hp": 2453,
+                  "attack": 17,
                   "defense": 0
                 }
               ],
-              "hp_total": 2886,
+              "hp_total": 2453,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
@@ -16687,28 +19866,28 @@
                 {
                   "id": "hao_zhao",
                   "name": "학소",
-                  "hp": 3234,
-                  "attack": 21,
+                  "hp": 2749,
+                  "attack": 18,
                   "defense": 0
                 }
               ],
-              "hp_total": 3234,
+              "hp_total": 2749,
               "action_count": 4,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 6120,
+          "hp_total": 5202,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 6120,
+      "boss_hp": 5202,
       "boss_delta": {
-        "amount": 320,
-        "percent": 5.52,
-        "previous": 5800
+        "amount": 134,
+        "percent": 2.64,
+        "previous": 5068
       },
       "grants": {
         "meta_coins": 8200,
@@ -16723,9 +19902,9 @@
           "name": "동전",
           "amount": 8200,
           "delta": {
-            "amount": 900,
-            "percent": 12.33,
-            "previous": 7300
+            "amount": 450,
+            "percent": 5.81,
+            "previous": 7750
           }
         },
         {
@@ -16733,9 +19912,9 @@
           "name": "치적",
           "amount": 2300,
           "delta": {
-            "amount": 300,
-            "percent": 15.0,
-            "previous": 2000
+            "amount": 150,
+            "percent": 6.98,
+            "previous": 2150
           }
         },
         {
@@ -16743,9 +19922,9 @@
           "name": "보석",
           "amount": 220,
           "delta": {
-            "amount": 20,
-            "percent": 10.0,
-            "previous": 200
+            "amount": 10,
+            "percent": 4.76,
+            "previous": 210
           }
         },
         {
@@ -16753,9 +19932,9 @@
           "name": "영지 자재",
           "amount": 950,
           "delta": {
-            "amount": 150,
-            "percent": 18.75,
-            "previous": 800
+            "amount": 75,
+            "percent": 8.57,
+            "previous": 875
           }
         },
         {
@@ -16772,10 +19951,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_eight_chencang.json",
       "board_path": "data/boards/chapter_eight_chencang.json",
       "difficulty": {
-        "hp": 8.391973,
+        "hp": 5.567358,
         "attack": 1.465,
-        "boss_hp": 10.234114,
-        "boss_attack": 1.165714,
+        "boss_hp": 8.698997,
+        "boss_attack": 1.0,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.272727,
@@ -17040,7 +20219,10 @@
           "command": 12,
           "guard": 12
         },
-        "boss_hp_budget": 6120,
+        "boss_hp_budget": 5202,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 28,
           "max_hp": 120,
@@ -17048,13 +20230,18 @@
         },
         "total_merit_cost": 21561,
         "next_upgrade_cost": 1604,
-        "prior_first_clear_merit": 21050,
-        "first_clear_affordable_upgrades": 41,
-        "extra_merit": 511,
+        "prior_first_clear_merit": 26585,
+        "first_clear_affordable_upgrades": 44,
+        "extra_merit": 0,
         "training_cycles": [
+          0,
+          0,
+          0
+        ],
+        "training_grants": [
           32,
-          22,
-          16
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -17136,8 +20323,8 @@
     },
     {
       "id": "chapter_eight_wuzhang",
-      "number": 28,
-      "title": "8-4 오장원",
+      "number": 33,
+      "title": "8-5 오장원",
       "chapter": "제8장",
       "board_type": "monopoly",
       "status": "전용 지도 · 신규 발급/복원·사건/전투/정산 연결 · 기발급 순환판 보존",
@@ -17161,18 +20348,18 @@
                 {
                   "id": "wuzhang_soldier",
                   "name": "오장원 수비병",
-                  "hp": 691,
+                  "hp": 459,
                   "attack": 31,
                   "defense": 0
                 }
               ],
-              "hp_total": 691,
+              "hp_total": 459,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 691,
+          "hp_total": 459,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -17190,18 +20377,18 @@
                 {
                   "id": "wuzhang_guard",
                   "name": "오장원 정예병",
-                  "hp": 1002,
+                  "hp": 665,
                   "attack": 32,
                   "defense": 0
                 }
               ],
-              "hp_total": 1002,
+              "hp_total": 665,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1002,
+          "hp_total": 665,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -17219,18 +20406,18 @@
                 {
                   "id": "wuzhang_captain",
                   "name": "오장원 수비대장",
-                  "hp": 1313,
+                  "hp": 871,
                   "attack": 34,
                   "defense": 0
                 }
               ],
-              "hp_total": 1313,
+              "hp_total": 871,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1313,
+          "hp_total": 871,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -17248,12 +20435,12 @@
                 {
                   "id": "sima_yi",
                   "name": "사마의",
-                  "hp": 3046,
-                  "attack": 35,
+                  "hp": 2589,
+                  "attack": 30,
                   "defense": 0
                 }
               ],
-              "hp_total": 3046,
+              "hp_total": 2589,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -17264,28 +20451,28 @@
                 {
                   "id": "sima_yi",
                   "name": "사마의",
-                  "hp": 3414,
-                  "attack": 37,
+                  "hp": 2902,
+                  "attack": 31,
                   "defense": 0
                 }
               ],
-              "hp_total": 3414,
+              "hp_total": 2902,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 6460,
+          "hp_total": 5491,
           "spawn_count": 2,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 6460,
+      "boss_hp": 5491,
       "boss_delta": {
-        "amount": 340,
+        "amount": 289,
         "percent": 5.56,
-        "previous": 6120
+        "previous": 5202
       },
       "grants": {
         "meta_coins": 9200,
@@ -17360,10 +20547,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_eight_wuzhang.json",
       "board_path": "data/boards/chapter_eight_wuzhang.json",
       "difficulty": {
-        "hp": 8.641436,
+        "hp": 5.732855,
         "attack": 1.47,
-        "boss_hp": 10.538336,
-        "boss_attack": 1.180328,
+        "boss_hp": 8.957586,
+        "boss_attack": 1.003279,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.26087,
@@ -17628,7 +20815,10 @@
           "command": 12,
           "guard": 12
         },
-        "boss_hp_budget": 6460,
+        "boss_hp_budget": 5491,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 29,
           "max_hp": 120,
@@ -17636,13 +20826,18 @@
         },
         "total_merit_cost": 23165,
         "next_upgrade_cost": 1684,
-        "prior_first_clear_merit": 23350,
-        "first_clear_affordable_upgrades": 43,
+        "prior_first_clear_merit": 28885,
+        "first_clear_affordable_upgrades": 46,
         "extra_merit": 0,
         "training_cycles": [
           0,
           0,
           0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -17732,8 +20927,8 @@
     },
     {
       "id": "chapter_eight_shu_fall",
-      "number": 29,
-      "title": "8-5 촉 멸망",
+      "number": 34,
+      "title": "8-6 촉 멸망",
       "chapter": "제8장",
       "board_type": "pokemon",
       "status": "산림 협곡/남쪽 보급 고리 · 본편 발급·저장·사건·전투·정산 연결",
@@ -17757,32 +20952,32 @@
                 {
                   "id": "shu_fall_soldier_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 240,
-                  "attack": 31,
+                  "hp": 119,
+                  "attack": 26,
                   "defense": 0
                 },
                 {
                   "id": "shu_fall_soldier_guard_2",
                   "name": "우익 호위병",
-                  "hp": 240,
-                  "attack": 31,
+                  "hp": 119,
+                  "attack": 26,
                   "defense": 0
                 },
                 {
                   "id": "shu_fall_soldier",
                   "name": "촉 멸망 수비병",
-                  "hp": 240,
-                  "attack": 31,
+                  "hp": 119,
+                  "attack": 26,
                   "defense": 0
                 }
               ],
-              "hp_total": 720,
+              "hp_total": 357,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 720,
+          "hp_total": 357,
           "spawn_count": 3,
           "gold": 20,
           "xp": 100
@@ -17800,32 +20995,32 @@
                 {
                   "id": "shu_fall_guard_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 355,
-                  "attack": 32,
+                  "hp": 177,
+                  "attack": 28,
                   "defense": 0
                 },
                 {
                   "id": "shu_fall_guard_guard_2",
                   "name": "우익 호위병",
-                  "hp": 355,
-                  "attack": 32,
+                  "hp": 177,
+                  "attack": 28,
                   "defense": 0
                 },
                 {
                   "id": "shu_fall_guard",
                   "name": "촉 멸망 정예병",
-                  "hp": 355,
-                  "attack": 32,
+                  "hp": 177,
+                  "attack": 28,
                   "defense": 0
                 }
               ],
-              "hp_total": 1065,
+              "hp_total": 531,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1065,
+          "hp_total": 531,
           "spawn_count": 3,
           "gold": 32,
           "xp": 100
@@ -17843,32 +21038,32 @@
                 {
                   "id": "shu_fall_captain_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 462,
-                  "attack": 34,
+                  "hp": 230,
+                  "attack": 29,
                   "defense": 0
                 },
                 {
                   "id": "shu_fall_captain_guard_2",
                   "name": "우익 호위병",
-                  "hp": 462,
-                  "attack": 34,
+                  "hp": 230,
+                  "attack": 29,
                   "defense": 0
                 },
                 {
                   "id": "shu_fall_captain",
                   "name": "촉 멸망 수비대장",
-                  "hp": 462,
-                  "attack": 34,
+                  "hp": 230,
+                  "attack": 29,
                   "defense": 0
                 }
               ],
-              "hp_total": 1386,
+              "hp_total": 690,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1386,
+          "hp_total": 690,
           "spawn_count": 3,
           "gold": 45,
           "xp": 100
@@ -17886,26 +21081,26 @@
                 {
                   "id": "deng_ai_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 1072,
-                  "attack": 37,
+                  "hp": 911,
+                  "attack": 27,
                   "defense": 0
                 },
                 {
                   "id": "deng_ai_guard_2",
                   "name": "우익 호위병",
-                  "hp": 1072,
-                  "attack": 37,
+                  "hp": 911,
+                  "attack": 27,
                   "defense": 0
                 },
                 {
                   "id": "deng_ai",
                   "name": "등애",
-                  "hp": 1072,
-                  "attack": 37,
+                  "hp": 911,
+                  "attack": 27,
                   "defense": 0
                 }
               ],
-              "hp_total": 3216,
+              "hp_total": 2733,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -17916,42 +21111,42 @@
                 {
                   "id": "deng_ai_guard_1",
                   "name": "좌익 호위병",
-                  "hp": 1202,
-                  "attack": 38,
+                  "hp": 1021,
+                  "attack": 28,
                   "defense": 0
                 },
                 {
                   "id": "deng_ai_guard_2",
                   "name": "우익 호위병",
-                  "hp": 1202,
-                  "attack": 38,
+                  "hp": 1021,
+                  "attack": 28,
                   "defense": 0
                 },
                 {
                   "id": "deng_ai",
                   "name": "등애",
-                  "hp": 1202,
-                  "attack": 38,
+                  "hp": 1021,
+                  "attack": 28,
                   "defense": 0
                 }
               ],
-              "hp_total": 3606,
+              "hp_total": 3063,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 6822,
+          "hp_total": 5796,
           "spawn_count": 6,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 6822,
+      "boss_hp": 5796,
       "boss_delta": {
-        "amount": 362,
-        "percent": 5.6,
-        "previous": 6460
+        "amount": 305,
+        "percent": 5.55,
+        "previous": 5491
       },
       "grants": {
         "meta_coins": 10500,
@@ -18036,10 +21231,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_eight_shu_fall.json",
       "board_path": "data/boards/chapter_eight_shu_fall.json",
       "difficulty": {
-        "hp": 8.876825,
-        "attack": 1.475,
-        "boss_hp": 10.825397,
-        "boss_attack": 1.219672,
+        "hp": 4.416762,
+        "attack": 1.25375,
+        "boss_hp": 9.201587,
+        "boss_attack": 0.914754,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.26087,
@@ -18304,7 +21499,11 @@
           "command": 13,
           "guard": 12
         },
-        "boss_hp_budget": 6820,
+        "boss_hp_budget": 5797,
+        "regular_hp_share": 0.48,
+        "boss_pressure_scale": 0.75,
+        "boss_attack_floor": 0.9,
+        "regular_pressure_scale": 0.85,
         "stats": {
           "attack": 29,
           "max_hp": 126,
@@ -18312,13 +21511,18 @@
         },
         "total_merit_cost": 24849,
         "next_upgrade_cost": 1766,
-        "prior_first_clear_merit": 25950,
-        "first_clear_affordable_upgrades": 44,
+        "prior_first_clear_merit": 31485,
+        "first_clear_affordable_upgrades": 47,
         "extra_merit": 0,
         "training_cycles": [
           0,
           0,
           0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -18359,8 +21563,8 @@
     },
     {
       "id": "chapter_eight_wu_fall",
-      "number": 30,
-      "title": "8-6 오 멸망",
+      "number": 35,
+      "title": "8-7 오 멸망",
       "chapter": "제8장",
       "board_type": "slay",
       "status": "상륙지/성곽/선단 전용 지도/시작 카메라 제작 · 실제 Godot 검증 · 외형 검토",
@@ -18384,18 +21588,18 @@
                 {
                   "id": "wu_fall_soldier",
                   "name": "오 멸망 수비병",
-                  "hp": 525,
+                  "hp": 349,
                   "attack": 34,
                   "defense": 2
                 }
               ],
-              "hp_total": 525,
+              "hp_total": 349,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 525,
+          "hp_total": 349,
           "spawn_count": 1,
           "gold": 20,
           "xp": 100
@@ -18413,18 +21617,18 @@
                 {
                   "id": "wu_fall_guard",
                   "name": "오 멸망 정예병",
-                  "hp": 764,
+                  "hp": 507,
                   "attack": 36,
                   "defense": 2
                 }
               ],
-              "hp_total": 764,
+              "hp_total": 507,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 764,
+          "hp_total": 507,
           "spawn_count": 1,
           "gold": 32,
           "xp": 100
@@ -18442,18 +21646,18 @@
                 {
                   "id": "wu_fall_captain",
                   "name": "오 멸망 수비대장",
-                  "hp": 1002,
+                  "hp": 665,
                   "attack": 37,
                   "defense": 2
                 }
               ],
-              "hp_total": 1002,
+              "hp_total": 665,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 1002,
+          "hp_total": 665,
           "spawn_count": 1,
           "gold": 45,
           "xp": 100
@@ -18471,12 +21675,12 @@
                 {
                   "id": "wang_jun",
                   "name": "왕준",
-                  "hp": 2318,
-                  "attack": 37,
+                  "hp": 1970,
+                  "attack": 32,
                   "defense": 2
                 }
               ],
-              "hp_total": 2318,
+              "hp_total": 1970,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -18487,12 +21691,12 @@
                 {
                   "id": "wang_jun",
                   "name": "왕준",
-                  "hp": 2602,
-                  "attack": 39,
+                  "hp": 2212,
+                  "attack": 33,
                   "defense": 2
                 }
               ],
-              "hp_total": 2602,
+              "hp_total": 2212,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
@@ -18503,28 +21707,28 @@
                 {
                   "id": "wang_jun",
                   "name": "왕준",
-                  "hp": 2880,
-                  "attack": 39,
+                  "hp": 2448,
+                  "attack": 33,
                   "defense": 2
                 }
               ],
-              "hp_total": 2880,
+              "hp_total": 2448,
               "action_count": 1,
               "hit_count": 1,
               "specials": {}
             }
           ],
-          "hp_total": 7800,
+          "hp_total": 6630,
           "spawn_count": 3,
           "gold": 100,
           "xp": 0
         }
       ],
-      "boss_hp": 7800,
+      "boss_hp": 6630,
       "boss_delta": {
-        "amount": 978,
-        "percent": 14.34,
-        "previous": 6822
+        "amount": 834,
+        "percent": 14.39,
+        "previous": 5796
       },
       "grants": {
         "meta_coins": 13000,
@@ -18609,10 +21813,10 @@
       "content_path": "data/tutorial/attack_rotation/chapter_eight_wu_fall.json",
       "board_path": "data/boards/chapter_eight_wu_fall.json",
       "difficulty": {
-        "hp": 5.415749,
+        "hp": 3.592887,
         "attack": 1.48,
-        "boss_hp": 6.604572,
-        "boss_attack": 1.169388,
+        "boss_hp": 5.613887,
+        "boss_attack": 1.0,
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.25,
@@ -18877,7 +22081,10 @@
           "command": 13,
           "guard": 13
         },
-        "boss_hp_budget": 7800,
+        "boss_hp_budget": 6630,
+        "regular_hp_share": 0.64,
+        "boss_pressure_scale": 0.85,
+        "boss_attack_floor": 1.0,
         "stats": {
           "attack": 30,
           "max_hp": 126,
@@ -18885,13 +22092,18 @@
         },
         "total_merit_cost": 28465,
         "next_upgrade_cost": 1936,
-        "prior_first_clear_merit": 29150,
-        "first_clear_affordable_upgrades": 46,
+        "prior_first_clear_merit": 34685,
+        "first_clear_affordable_upgrades": 49,
         "extra_merit": 0,
         "training_cycles": [
           0,
           0,
           0
+        ],
+        "training_grants": [
+          32,
+          48,
+          64
         ],
         "chapter_start": false
       },
@@ -18977,12 +22189,14 @@
     "data/boards/chapter_eight_chencang.json": "57c88dc420b3c3f83804cbca302f6c9e63a760a383d2cb0f787b020f64ef07bc",
     "data/boards/chapter_eight_jieting.json": "8bcf6818bc7b1ac5e6c33929f69ee34dde433001c5e16ef82ae79f03bd5c4059",
     "data/boards/chapter_eight_nanzhong.json": "0422b34b4a73c9c43c8521d63ee6ed1d3e949506790094a39e9226f2b86132e4",
+    "data/boards/chapter_eight_shiting.json": "8ec8e18b66083ff5defeed14b552e585979edc5cd627358e5528359126dcfea9",
     "data/boards/chapter_eight_shu_fall.json": "6dcc24a765348519b90563a57efd1c585c151c1b4ee4a8c0faf60c3dd273aa48",
     "data/boards/chapter_eight_wu_fall.json": "94fe66ba9b83bc6adcab3d16b8ed703eb386a88e4b7cefd5278908eec15b748e",
     "data/boards/chapter_eight_wuzhang.json": "83904118c98efa4c0a2c7d126d9ec4b4349a28a63fde869d0b9b504e5c709d7b",
     "data/boards/chapter_five_changban.json": "60a889ef68a026b0b054ea6ef35c1516d6df644dcacb65b72c6620add9cdae9d",
     "data/boards/chapter_five_xiangyang_escape.json": "433dd792f48c7dc8bb8e36c9248dd5aa8822e6cc7c4eaeb4a0fcce97678ffd5e",
     "data/boards/chapter_five_xinye.json": "3ac983705311973c53d2eec0917cde47a57f3e287a63ecee65a476be5f7e93fb",
+    "data/boards/chapter_four_bailangshan.json": "a8a83f56baae5a3569d64a3da9dbec1d64e1bcc977a50562e23912c53fdbdd97",
     "data/boards/chapter_four_baima.json": "37897fbda66ac60bbf9606eba16491648888fdeb92248cd20e50f348a973fb34",
     "data/boards/chapter_four_guandu.json": "7fea8e61c6f7dc1501296b93aaba7a0a0c17720581289036b7bc13ed88a46248",
     "data/boards/chapter_four_wuchao.json": "890f357f97baffb3e3ded91b7dec63529476fa7f7822bc040f56919b0a21f3a6",
@@ -18990,12 +22204,15 @@
     "data/boards/chapter_one_yellow_turban.json": "342f08ce131347fd00087fd7bd24ed0eed4b2f674969e043e316510d7219729f",
     "data/boards/chapter_seven_fancheng_jingzhou.json": "e41267af876b84ae1a4486ecc86a33c3f5690e2dfb1043c945cf77607d58749a",
     "data/boards/chapter_seven_hanzhong.json": "ef63e7d81f40db4e3b3961b49b6ba4acea96b68ff14c7fc2efed2f748c6ca893",
+    "data/boards/chapter_seven_hefei.json": "ca6421fda3250689712b0bb9cec18381c81790e7f590e89d99f87b2c7894fb05",
     "data/boards/chapter_seven_nanjun.json": "a82b755f03951b84f7b9c7b982705cd4e7740dfaf810e0fead8b340831844438",
+    "data/boards/chapter_seven_tongguan.json": "0fdaeff15c824a1730b3205d002701fd0a709b720eb98bb22b3e908deb9ded53",
     "data/boards/chapter_seven_yiling.json": "ef9df6860d475050afbd72e2df3c39472099ea4db1be602399c9dcbad35bad13",
     "data/boards/chapter_seven_yizhou.json": "2a3afab43e734a1eb10bc13f5a9be5f2687b9e81cd75090c0a74d24b4e4257bc",
     "data/boards/chapter_six_chained_fleet.json": "45923bc6b0068029ff841a7dfd175452fa50b0b74ded1ed3f11793a9bfc6fdb7",
     "data/boards/chapter_six_red_cliffs.json": "e996c55f170d0f5b8cb50ea24aa5b6bade331b7f7a5cfd4facc78cc39f43a844",
     "data/boards/chapter_six_yangtze.json": "25ee5abe5d7dfd52a6bacd825f9d4c1eba83f74a156be1bc77b016bfd745a917",
+    "data/boards/chapter_three_jiangdong.json": "3e0308baebe0552b4b3308258dd4c2c01cbf92f66381d58c0223d1deffac89f6",
     "data/boards/chapter_three_shouchun.json": "ac46dfc6e91ebfad3d95856c1935127c73d9b6879682dc91ac5ed79911966958",
     "data/boards/chapter_three_wancheng.json": "00597c8f8c3dbc1d40be2a4c30055bfc3135253230642a81e49e90d89ac9fc82",
     "data/boards/chapter_three_xiaopei.json": "dfb27140ada79592ef9d62e07d08f335de6bdc618337057a74b866ae33937b6d",
@@ -19007,19 +22224,23 @@
     "data/boards/layouts/changban_routes.json": "8bc08dc5a879f88244e2cb3fd08dc11bdf2d27b93122c6d0db01d546514a8827",
     "data/boards/layouts/guandu_routes.json": "d796b1c73d3e67395f9f5e258843760e1fbb5da32f3c7b6a86f84b94de49ddfe",
     "data/boards/layouts/hanzhong_routes.json": "6845e83f4c8b8688b91519bed7e36e8c0031b336547289935cfe842e527abb0b",
+    "data/boards/layouts/jiangdong_routes.json": "f52413f6bf4c473c07788c65d73eda8c92fcd02a86a1555397a5afeec0a4d13f",
     "data/boards/layouts/luoyang_streets.json": "a6b52547524b2379c75abc2e23a899b592b78255106935a9039c3c18d07c3eae",
     "data/boards/layouts/nanzhong_routes.json": "70329d5cdb83e58907b9ecaba3640e6f5a5c6478eb5d8e235549aca12af3a513",
     "data/boards/layouts/red_cliffs_routes.json": "c1bef1ce89edb6fe6d13842bbf6a3db4e0bb43b607738e9422957f33e9e24260",
+    "data/boards/layouts/shiting_routes.json": "d9fee15bdf42c0cc9ad1aefe48087d4753e32793d75b2aea143c0a44c1faa2ba",
     "data/boards/layouts/shouchun_routes.json": "3194a3e6dc53651c31a91b137c9e56f54daf68446eeb558cb079231332e7460f",
+    "data/boards/layouts/tongguan_routes.json": "510187a4e81bb4501081e5a73c148e50290f9d6b96d7095a20dafb20d77c7725",
     "data/boards/layouts/wuzhang_routes.json": "df30fae6064d1330970b3a60dbfe20fb10d469666553c3b1410417fc4931e7ff",
-    "data/campaign/difficulty.json": "f92191502b2746e13fe46ac418291f83e0586b8ab8100197518a019171d57b4d",
-    "data/campaign/growth_targets.json": "7ff4b094126b1d9d8300911dd650e4932b1111798e418665348f72db39ac75f0",
+    "data/campaign/difficulty.json": "76d0b0c5343fc91aa0b3e54fed2581576eecf9f19ad8260b42735067fd607276",
+    "data/campaign/growth_targets.json": "790682c9ac27fc3c39e88557244330a04e01ad0e29a8d39050ccb734ddd21bf3",
     "data/campaign/slay_board.json": "f39dcce87997eaebee2a8ee5de9ebe687d05a2120bc19a1879eb28145a41d719",
-    "data/campaign/stages.json": "46315bc12d73ede45d8acb4834fdbf5e2352cbfd75fd62ddde4d42a934621828",
+    "data/campaign/stages.json": "d1731d8eaf282369f29ec72ce5efab8928771de1a1191d4e1b62e0cf0388f87a",
     "data/campaign/wancheng_streets.json": "3ea5adf1521eb3e3e3f4b4f980cb4f5215e30ab47ff37b184238a7d99ff3d863",
-    "data/economy/campaign_rewards.json": "d8b74380f2ae7ad887dc5b0eba9d1d371f777e65475e38d5859c54176713fc80",
-    "data/economy/ruler_growth.json": "e4163d9b2d57590279975521e43e173eee1db560e058e363f7dcc1b505205ae0",
+    "data/economy/campaign_rewards.json": "032f7e5813e09f5ca37937f44d881de5eb58c53efc7437c4937886ebda7e6ad9",
+    "data/economy/ruler_growth.json": "34d8660e8bf75c9a3314d8c6d65be438f98e00e02a5328031154725a2380b193",
     "data/field_maps/fancheng_floodplain.json": "c9b561ec3447c4ac6319aa2a01b696ecac1464e67037bc18a7a41966209905da",
+    "data/field_maps/hefei_xiaoyao.json": "6fee4f9b5008fb979dda6117f5ea424a0adcce30f3a7e9ee836599dd8f69cdbe",
     "data/field_maps/jieting_ridges.json": "e53cd025b83c0f03a5894c8ab1b13c264184d5be337bb85181e96949a220c79a",
     "data/field_maps/nanjun_inner_city.json": "9fef15d5903224c42efd4951eb73e9a68cda5b459bfb2c38b461aa42f0ee7032",
     "data/field_maps/shu_fall_gorges.json": "a638746bbf4d18533932e4316c48e8f820f20cdda289a08941c20121c2067a73",
@@ -19029,28 +22250,33 @@
     "data/field_maps/yanjin_crossings.json": "e43a9e4bb9f074c2f20b2fff27f0a1c23650a83b44148d3963c6dfc5990dfaf1",
     "data/field_maps/yanzhou.json": "30cf99feb729d6f3e99a0ae6b477c99264736184606ee3c206cd05391b980714",
     "data/field_maps/yanzhou_city_blocks.json": "c9c8630f8caa0fd37eaf976066564eeffe84e84cd2705e0bc9e2f3374e691ed4",
-    "data/territory/city_policy.json": "30a95b25d16b843731462caae905d212c70026a39f7b3cc5f839a55e296941ac",
+    "data/territory/city_policy.json": "8e18d1201267dd96a3b09481831d1a4ab4a929b5ef6765ab9ee664617ac8aea0",
     "data/tutorial/attack_rotation/chapter_eight_chencang.json": "8f3b0c1f7319497a22a77714c6e3b9d43198d162410f276c8c06e02927db9b16",
     "data/tutorial/attack_rotation/chapter_eight_jieting.json": "b00f4eb7be97ca47c000383be10b4562e3c13300605327b35ca77b4e056c6d60",
     "data/tutorial/attack_rotation/chapter_eight_nanzhong.json": "938e8ad1c8400f4f1009346ee0636783a916e3aa2b82c41755af3c5fa73263ce",
+    "data/tutorial/attack_rotation/chapter_eight_shiting.json": "f601697d69cfb56b3e38be2b3edc4d70bb90a8c8bdc4fed6d49744a69583feda",
     "data/tutorial/attack_rotation/chapter_eight_shu_fall.json": "91607274c9f8811b195ed2c7b43218aad3d1f34961d4239f9d2ec86b57fa8284",
     "data/tutorial/attack_rotation/chapter_eight_wu_fall.json": "db73070a0a99291ffbe7fb94d0966d2e769d6c9fc553075413d764a28db9cbdd",
     "data/tutorial/attack_rotation/chapter_eight_wuzhang.json": "ac3718e155fcf1237c3b7156244f8ee83e81c6ca28311bbeee2914975829f5d1",
     "data/tutorial/attack_rotation/chapter_five_changban.json": "72ccac8fd3a6574e6164e5d4422bf1a2775aa3c2bc0a3f47e993c76bdcb580f6",
     "data/tutorial/attack_rotation/chapter_five_xiangyang_escape.json": "d36262ca155a08bae09d94592ae0198a408385c5232ec08f7c2c32e5ed5855db",
     "data/tutorial/attack_rotation/chapter_five_xinye.json": "9d779cadf828e81c4d01bdaba5d25368d43b24ac818ef2868d9226b5e7b249a7",
+    "data/tutorial/attack_rotation/chapter_four_bailangshan.json": "3f7fb0e08bf2628f230b940df0c8fb73dbfb8d6708807b5832290cdac0b1464d",
     "data/tutorial/attack_rotation/chapter_four_baima.json": "01a1110c3126a35ee3ca8d8531e9d6d5c960820b32bc0c0e2e0db5f6cafe2968",
     "data/tutorial/attack_rotation/chapter_four_guandu.json": "a6175e7a9cca7a9f7b680570160e40af3600cc71083cd4faf4a646122136434b",
     "data/tutorial/attack_rotation/chapter_four_wuchao.json": "dfabf0c866c484a4ef24ee248cbb98502b02a8679416fb73241bdfea8d62b4dc",
     "data/tutorial/attack_rotation/chapter_four_yanjin.json": "df01d2b7513b5182b9e8ec9f409fbfbc8c849f4548102af97af800e7abb7690c",
     "data/tutorial/attack_rotation/chapter_seven_fancheng_jingzhou.json": "a39430310f57616cd4a91d1744c9e9e9f13fe420abf21604e2cd203a88e220ff",
     "data/tutorial/attack_rotation/chapter_seven_hanzhong.json": "2da0405b85a6b1981219b6cbdbc3c6455005bc2c0f5d70cdd994709f43dfa35c",
+    "data/tutorial/attack_rotation/chapter_seven_hefei.json": "12b3ef023381d4130454cab308dc9051397692f6bedd1b2bd4099975e9366c6a",
     "data/tutorial/attack_rotation/chapter_seven_nanjun.json": "650cc85282038ac10c1e6ebdfa82153ba2e00281d0bfcfadb0b6b2e6faeeff16",
+    "data/tutorial/attack_rotation/chapter_seven_tongguan.json": "862b326fa7512a2f66e6532324b47a2a46fc829b9268791fdf9b110f895a5dcb",
     "data/tutorial/attack_rotation/chapter_seven_yiling.json": "5939ef0495215deefc9e72afef8804ee0a744e2615210f98904308f9eafe7ee0",
     "data/tutorial/attack_rotation/chapter_seven_yizhou.json": "c32c54019b3fa9721e5042135f049dc99a0b666ad611d04f42d31b2ef886ecbd",
     "data/tutorial/attack_rotation/chapter_six_chained_fleet.json": "8faecf5b60c31268c5ec25540dfb1add1fdedaf377e3e7f9b647eecbff1138ba",
     "data/tutorial/attack_rotation/chapter_six_red_cliffs.json": "5ecc8dc27cab96318fbd773eca65d6b0d4687d9fb1fa7458bfb6e5a782f35ef5",
     "data/tutorial/attack_rotation/chapter_six_yangtze.json": "e8bbe24f294c0172b111e4356f29d9d4a3684fbc287a22722b41f6f164005acb",
+    "data/tutorial/attack_rotation/chapter_three_jiangdong.json": "a5833d43e7c2d99ec3cd4e3f0e3c09d7c7226d7012b34faf0cf6a0f71269fa07",
     "data/tutorial/attack_rotation/chapter_three_shouchun.json": "78afdeeaaf0ef47fea3923284e189736f33d36fd1aec909fb5220351434a18e8",
     "data/tutorial/attack_rotation/chapter_three_wancheng.json": "84c8dfb62cfcfd5e2f4541f441a206fdd8a1c86c02737690f2a76c6f110757c1",
     "data/tutorial/attack_rotation/chapter_three_xiaopei.json": "3dc397e19488f7dbdbba8dcca61286a157bd163ed13fdda6172fbe4579118b51",
@@ -19062,28 +22288,28 @@
     "data/tutorial/chapter_two_sishui.json": "34e3309ee8ecc92c17e2e2de8069a888df78039b1215195af36981e1cf23480a",
     "data/tutorial/march_interactions.json": "58f0045fe7f3f8c9ba9b7304c0e75cf0f583aae36f604a164a567d18d10e8008",
     "data/tutorial/yellow_turban_march.json": "32525c41cbae97f1ccee5b6e10cb399b67d06dcb5959477af429c64c0cc6d2b2",
-    "docs/product/CAMPAIGN_BOARD_STATUS.md": "fa1754ee68e91c6b019643ae9f59b2dc8842d7602372892c0a2dba2561594be2",
+    "docs/product/CAMPAIGN_BOARD_STATUS.md": "02e6c2b5ec51fcd0dc47c197329fee10689cfd0f7e4966c582113615c4b7d34f",
     "docs/product/reports/campaign_growth_balance.json": "83665d77468fa64b51576fd0cf53e57c62f22c58a2a215b7448d8f90f08921fa",
     "src/board/authored_field_definition.gd": "f96e372395c02182091ec2bee2501369ef26a6f278a852a9fd5d319efe6297a2",
     "src/board/authored_field_map.gd": "e9e9eec215141aa2975de5e7bf590600a8bea99abd6c328f8542dc38c5abce49",
-    "src/board/field_map_catalog.gd": "6424d7e493ac7bcd392446719fb3a7e2728762cb5c8d83478ddc53b26b2fdf20",
-    "src/board/field_map_model.gd": "1bc72229259915b2363e7b1e43a024766c15bd71a07f088018d273957419d77f",
-    "src/board/grass_encounters.gd": "80e3a9ff7930e62d727dd7c168a98d1bb14b46641d6197fa9ceb5decf0f4fd1a",
-    "src/board/monopoly_map_catalog.gd": "5632539ea70c4f1af4c4b659db5be838b134edb1de4fed0b26948eb28269b801",
+    "src/board/field_map_catalog.gd": "2c9084e92b4d1e27225d3e622580a7c0cbfb66783285a28bedcfcee8b55a57b6",
+    "src/board/field_map_model.gd": "c0d186f9fcfbeec793a5ecbd72875eaf7c86e849b3051a8ecff3ad7c0c936c22",
+    "src/board/grass_encounters.gd": "7e33b4a72583b7fa2996a280014fb1e627ee9174c993dd4774edb8bd7d3a07a1",
+    "src/board/monopoly_map_catalog.gd": "5d5548ca46d5aa4651d2ea60ef9455c4f6a5cb93508791c5832812a5895d1d59",
     "src/board/monopoly_route_cursor.gd": "b853f6164ef929982311eb21e81edd4651fd52abcdcc05c0f11fd796e1c6ca6c",
-    "src/board/pokemon_board_model.gd": "c92405fccfb0da7ee34545834b45ea9e6555510390acc880bf654d904e74be41",
-    "src/board/slay_route_map.gd": "93d2abf213701ae895cbc613f4f5de40520968a2383799ef9bf69ca54dc99965",
+    "src/board/pokemon_board_model.gd": "a9e10b7f4c8edb0b89f671bc1995e6ba23f670238017db79db8ad674339a4e6d",
+    "src/board/slay_route_map.gd": "4bd361442608ecaefe04b4c2ad6f4ac60d549cc70ed290e63a5aa4c133026831",
     "src/campaign/campaign_difficulty.gd": "86fcacf66a7ab1e81596214a1bd2f071f0adda928a19c0f9bb33f2d15bd93e3d",
-    "src/campaign/field_run.gd": "b0b5ebc23164cd926f805f9ac9fae00b900f2b1a68c7cbb6feec03a3d6333393",
-    "src/campaign/formation_content.gd": "df1ca29cd70df517a44fa32290d3b1e8b92560236afb1929c0c71bbece440623",
+    "src/campaign/field_run.gd": "edf2aba648a85de5e0cad22f33bcb4399a387b6980c05a3a9ab87bef1e40e6c4",
+    "src/campaign/formation_content.gd": "9a4dcbad438d6e2400816d4feec5d691cac59d41eef9a0fadfadec0d8b5b31f0",
     "src/campaign/monopoly_run.gd": "fdaf2ae7d77c881f5c14250e91c11ea456890d512f984f215b7a7c33afff810b",
-    "src/campaign/slay_run.gd": "d2167e4f74745bf3c901b65cf38ff69a5adf1d0177ab0ba1569796196a450b5f",
-    "src/meta/playfab/local_campaign_commands.gd": "7871aafd011ec7d4989c34f71c8d84fadeec7378e6db57919a25bcbb6ab1ad6a",
+    "src/campaign/slay_run.gd": "dac19e47454b660bd5f07be611b958a3013c7bf7135841faab5317748b0705bc",
+    "src/meta/playfab/local_campaign_commands.gd": "db4cf094b695d7172717170eddc8e86855dd75333fc21b5b3e234d8ee05f4974",
     "src/tutorial/tutorial_march_content.gd": "7c5c5b9ce8c8e04768f7d0c8a1b4c445a34cde2e9929e231d88f840877dd8cb1",
-    "src/tutorial/tutorial_march_run.gd": "477a1c019738464df61b853a51a9e4d01d76f7f31ef7ec70908fb337d096b9f2",
-    "tools/spec_portal/boards.py": "4a0a828a0fcbccef1b1e71cc20dda46df1b3f1217db4c0fce16c3d05a11bcfee",
+    "src/tutorial/tutorial_march_run.gd": "e25b0d70229b35b01490fcf3071c3f77edc3f37598d90de1d6b19f7cef103db9",
+    "tools/spec_portal/boards.py": "4c2165219daa7b55c0c0c109a457dc5290b2dadb3c567ef6760e4d5dfb171e2f",
     "tools/spec_portal/export_field_geometry.gd": "5d296a5295833dfdcee01ec4875c3b2370e6da280e67cda3c05d5b75d475042e",
-    "tools/spec_portal/field_geometry.json": "4260156de6d34a7889b93faa6a9b79f4c6c283457848c2e0a6faf874dee2c06b"
+    "tools/spec_portal/field_geometry.json": "bd8965a65472df9510f5b78ad616e8b4b0c589342fee16f3774283af45fe74c7"
   },
   "notes": [
     "권장 강화는 계정 누적 강화 횟수이며 원정 레벨과 별개. 권장치는 출정 제한이 아님. 무력/통솔/방비와 N 장수 편성·원정 등용을 함께 점검.",
