@@ -262,7 +262,7 @@
     "src/meta/card_shop.gd": "changed",
     "src/meta/recruitment/recruitment_presentation.gd": "changed",
     "docs/art/APPROVED_HERO_DETAIL_UI.md": "changed",
-    "docs/product/MOBILE_QUALITY_IMPROVEMENTS.md": "same",
+    "docs/product/MOBILE_QUALITY_IMPROVEMENTS.md": "changed",
     "src/meta/general_management.gd": "changed",
     "docs/product/CARD_DUPLICATE_ECONOMY_IMPLEMENTATION.md": "changed",
     "docs/product/CARD_INSTANCE_COMPARISON_IMPLEMENTATION.md": "same",
@@ -874,6 +874,7 @@
               ],
               "changed_sources": [
                 "docs/art/APPROVED_HERO_DETAIL_UI.md",
+                "docs/product/MOBILE_QUALITY_IMPROVEMENTS.md",
                 "src/meta/general_management.gd"
               ]
             },
@@ -1106,6 +1107,7 @@
                 "export_presets.cfg"
               ],
               "changed_sources": [
+                "docs/product/MOBILE_QUALITY_IMPROVEMENTS.md",
                 "export_presets.cfg"
               ]
             }
