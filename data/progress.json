@@ -222,7 +222,7 @@
     "docs/product/SERVER_ACCESS_POLICY.md": "same",
     "server/playfab/src/operation_journal.mjs": "changed",
     "docs/product/SERVER_COMPENSATION.md": "changed",
-    "docs/product/SERVER_OPERATIONS_OBSERVABILITY.md": "same",
+    "docs/product/SERVER_OPERATIONS_OBSERVABILITY.md": "changed",
     "docs/product/SERVER_OPERATIONS_RELEASE_GATES.md": "changed",
     "docs/product/DICE_PRESENTATION.md": "changed",
     "src/board/board_world.gd": "changed",
@@ -488,6 +488,7 @@
               ],
               "changed_sources": [
                 "docs/product/SERVER_COMPENSATION.md",
+                "docs/product/SERVER_OPERATIONS_OBSERVABILITY.md",
                 "docs/product/SERVER_OPERATIONS_RELEASE_GATES.md"
               ]
             },
