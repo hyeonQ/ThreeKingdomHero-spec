@@ -287,7 +287,7 @@
     "docs/product/META_SHOP_AND_STORY_FLASH_OFFER_SPEC.md": "changed",
     "tests/godot/test_run_force_quit.gd": "unpublished",
     "tests/godot/test_campaign_account_flow.gd": "changed",
-    "tests/godot/test_campaign_checkpoint_compatibility.gd": "same",
+    "tests/godot/test_campaign_checkpoint_compatibility.gd": "changed",
     "data/campaign/checkpoint_compatibility.json": "changed",
     "tests/godot/test_attack_rotation_resume.gd": "unpublished",
     "docs/product/COMBAT_LIFECYCLE.md": "unpublished",
@@ -583,6 +583,7 @@
                 "docs/product/CELL_GAMES.md",
                 "src/tutorial/run_checkpoint.gd",
                 "tests/godot/test_campaign_account_flow.gd",
+                "tests/godot/test_campaign_checkpoint_compatibility.gd",
                 "data/campaign/checkpoint_compatibility.json",
                 "tests/godot/test_attack_rotation_resume.gd"
               ]
