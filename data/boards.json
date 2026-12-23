@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T02:45:00.301280+00:00",
+  "generated_at": "2026-12-23T11:03:32.884727+00:00",
   "scope": "현재 작업 트리 · Easy 신규 로컬 원정 규칙. 기발급 원정/온라인 공개 상태와 구분. 미생성 지도는 등록 수치만 표시.",
   "items": {
     "meta_coins": "동전",
@@ -22297,7 +22297,7 @@
     "src/meta/playfab/local_campaign_commands.gd": "578fd339d73f1017c2add7dbda1d8b38ac22aae866e25d02598cbb2581d93a4d",
     "src/tutorial/tutorial_march_content.gd": "7c5c5b9ce8c8e04768f7d0c8a1b4c445a34cde2e9929e231d88f840877dd8cb1",
     "src/tutorial/tutorial_march_run.gd": "7c2e186368828fc6f7911aab43d7854bbe6c712ba966e6dcc2f284fd139cc8a6",
-    "tools/spec_portal/boards.py": "4c2165219daa7b55c0c0c109a457dc5290b2dadb3c567ef6760e4d5dfb171e2f",
+    "tools/spec_portal/boards.py": "e65a7f09a09b77dbf9cf7ce2a8d15022a90e8faa4254c31528798d67db16e594",
     "tools/spec_portal/export_field_geometry.gd": "5d296a5295833dfdcee01ec4875c3b2370e6da280e67cda3c05d5b75d475042e",
     "tools/spec_portal/field_geometry.json": "bd8965a65472df9510f5b78ad616e8b4b0c589342fee16f3774283af45fe74c7"
   },
@@ -22307,7 +22307,7 @@
     "보스 HP 합계는 모든 페이즈의 주체력 합. 보호막·소환·방어·회복을 더한 실질 내구도는 아님. 공격은 1회 기본값이며 행동 수/타격 수/특수공격을 함께 확인.",
     "첫 완료 보상은 계정당1회. 반복 클리어에 추가 계정 재화 지급은 현재 없음. 원정 금/레벨 경험치는 원정 안에서 쓰며 계정 동전으로 환전하지 않음.",
     "재화/카드의 공식 통합 교환가치는 미정. 비교 지수는 사용자가 입력한 가중치로만 계산하고 카드/휘장은 별도 비교. 기본값은 동전만1, 나머지0.",
-    "일반 등용패3개 또는 고급/특수패1개로 모집1회. 티켓 수/3은 누적 기준 환산이며 각 탄에서 즉시 가능한 횟수와 구분.",
+    "일반 등용패 1장으로 일반 뽑기 1회, 고급 등용패 1장으로 고급 뽑기 1회. 서로 교환하거나 합산하지 않음.",
     "장 마지막 보너스 뒤 다음 장 첫 탄은 감소할 수 있음. 증가율= (현재−직전)/직전×100. 이전0이면 신규/없음으로 표시."
   ]
 }
