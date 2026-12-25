@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T10:56:05.179783+00:00",
+  "generated_at": "2026-12-25T12:55:54.246511+00:00",
   "scope": "현재 작업 트리 · Easy 신규 로컬 원정 규칙. 기발급 원정/온라인 공개 상태와 구분. 미생성 지도는 등록 수치만 표시.",
   "items": {
     "meta_coins": "동전",
@@ -22288,12 +22288,12 @@
     "src/board/monopoly_map_catalog.gd": "5d5548ca46d5aa4651d2ea60ef9455c4f6a5cb93508791c5832812a5895d1d59",
     "src/board/monopoly_route_cursor.gd": "b853f6164ef929982311eb21e81edd4651fd52abcdcc05c0f11fd796e1c6ca6c",
     "src/board/pokemon_board_model.gd": "a9e10b7f4c8edb0b89f671bc1995e6ba23f670238017db79db8ad674339a4e6d",
-    "src/board/slay_route_map.gd": "4bd361442608ecaefe04b4c2ad6f4ac60d549cc70ed290e63a5aa4c133026831",
+    "src/board/slay_route_map.gd": "1146fd533f521bc59e4df2bdc92fb0ef093b502607211eade44037fca312eef0",
     "src/campaign/campaign_difficulty.gd": "86fcacf66a7ab1e81596214a1bd2f071f0adda928a19c0f9bb33f2d15bd93e3d",
     "src/campaign/field_run.gd": "edf2aba648a85de5e0cad22f33bcb4399a387b6980c05a3a9ab87bef1e40e6c4",
     "src/campaign/formation_content.gd": "9a4dcbad438d6e2400816d4feec5d691cac59d41eef9a0fadfadec0d8b5b31f0",
     "src/campaign/monopoly_run.gd": "fdaf2ae7d77c881f5c14250e91c11ea456890d512f984f215b7a7c33afff810b",
-    "src/campaign/slay_run.gd": "dac19e47454b660bd5f07be611b958a3013c7bf7135841faab5317748b0705bc",
+    "src/campaign/slay_run.gd": "a5f2af3abb712b2aace3946a15012db32e89e32366ac368a074dab7e6146e4c4",
     "src/meta/playfab/local_campaign_commands.gd": "578fd339d73f1017c2add7dbda1d8b38ac22aae866e25d02598cbb2581d93a4d",
     "src/tutorial/tutorial_march_content.gd": "7c5c5b9ce8c8e04768f7d0c8a1b4c445a34cde2e9929e231d88f840877dd8cb1",
     "src/tutorial/tutorial_march_run.gd": "7c2e186368828fc6f7911aab43d7854bbe6c712ba966e6dcc2f284fd139cc8a6",
