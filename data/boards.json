@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T12:55:54.246511+00:00",
+  "generated_at": "2026-12-26T04:48:56.699072+00:00",
   "scope": "현재 작업 트리 · Easy 신규 로컬 원정 규칙. 기발급 원정/온라인 공개 상태와 구분. 미생성 지도는 등록 수치만 표시.",
   "items": {
     "meta_coins": "동전",
@@ -580,7 +580,11 @@
         "tutorial_safety": true,
         "stat_scale": {
           "hp": 2.5,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 12
+          }
         }
       },
       "ruler": {
@@ -2118,7 +2122,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 2.0,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 11
+          }
         },
         "formation_specials": "phase_heavy_strike"
       },
@@ -2883,7 +2891,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.857143,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 14
+          }
         }
       },
       "ruler": {
@@ -3474,7 +3486,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.75,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 13
+          }
         }
       },
       "ruler": {
@@ -4083,7 +4099,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.6,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 14
+          }
         }
       },
       "ruler": {
@@ -4660,7 +4680,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.6,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 16
+          }
         }
       },
       "ruler": {
@@ -5235,7 +5259,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.6,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 22
+          }
         }
       },
       "ruler": {
@@ -5833,7 +5861,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.545455,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 18
+          }
         }
       },
       "ruler": {
@@ -6398,7 +6430,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.5,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 15
+          }
         }
       },
       "ruler": {
@@ -7021,7 +7057,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.5,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 28
+          }
         }
       },
       "ruler": {
@@ -7613,7 +7653,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.461538,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 19
+          }
         }
       },
       "ruler": {
@@ -8169,7 +8213,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.428571,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 17
+          }
         }
       },
       "ruler": {
@@ -8710,7 +8758,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.428571,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 28
+          }
         }
       },
       "ruler": {
@@ -9373,7 +9425,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.4,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 19
+          }
         }
       },
       "ruler": {
@@ -10033,7 +10089,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.4,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 24
+          }
         }
       },
       "ruler": {
@@ -10615,7 +10675,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.4,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 18
+          }
         }
       },
       "ruler": {
@@ -11156,7 +11220,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.375,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 21
+          }
         }
       },
       "ruler": {
@@ -11749,7 +11817,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.375,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 21
+          }
         }
       },
       "ruler": {
@@ -12397,7 +12469,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.352941,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 18
+          }
         }
       },
       "ruler": {
@@ -12938,7 +13014,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.333333,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 24
+          }
         }
       },
       "ruler": {
@@ -13531,7 +13611,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.333333,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 24
+          }
         }
       },
       "ruler": {
@@ -14108,7 +14192,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.315789,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 22
+          }
         }
       },
       "ruler": {
@@ -14652,7 +14740,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.315789,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 23
+          }
         }
       },
       "ruler": {
@@ -15296,7 +15388,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.315789,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 27
+          }
         }
       },
       "ruler": {
@@ -15951,7 +16047,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.315789,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 21
+          }
         }
       },
       "ruler": {
@@ -16495,7 +16595,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.3,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 24
+          }
         }
       },
       "ruler": {
@@ -17063,7 +17167,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.3,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 21
+          }
         }
       },
       "ruler": {
@@ -17618,7 +17726,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.285714,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 28
+          }
         }
       },
       "ruler": {
@@ -18283,7 +18395,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.285714,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 31
+          }
         }
       },
       "ruler": {
@@ -18837,7 +18953,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.272727,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 24
+          }
         }
       },
       "ruler": {
@@ -19382,7 +19502,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.272727,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 27
+          }
         }
       },
       "ruler": {
@@ -19958,7 +20082,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.272727,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 27
+          }
         }
       },
       "ruler": {
@@ -20554,7 +20682,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.26087,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 30
+          }
         }
       },
       "ruler": {
@@ -21228,7 +21360,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.26087,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 23
+          }
         }
       },
       "ruler": {
@@ -21810,7 +21946,11 @@
         "tutorial_safety": false,
         "stat_scale": {
           "hp": 1.25,
-          "attack_offset": 10
+          "attack_offset": 10,
+          "defense_ratio": {
+            "constant": 10,
+            "reference": 35
+          }
         }
       },
       "ruler": {
@@ -22222,8 +22362,8 @@
     "data/boards/layouts/shouchun_routes.json": "3194a3e6dc53651c31a91b137c9e56f54daf68446eeb558cb079231332e7460f",
     "data/boards/layouts/tongguan_routes.json": "510187a4e81bb4501081e5a73c148e50290f9d6b96d7095a20dafb20d77c7725",
     "data/boards/layouts/wuzhang_routes.json": "df30fae6064d1330970b3a60dbfe20fb10d469666553c3b1410417fc4931e7ff",
-    "data/campaign/difficulty.json": "76d0b0c5343fc91aa0b3e54fed2581576eecf9f19ad8260b42735067fd607276",
-    "data/campaign/growth_targets.json": "790682c9ac27fc3c39e88557244330a04e01ad0e29a8d39050ccb734ddd21bf3",
+    "data/campaign/difficulty.json": "77f97c475c5cc7e3b3d53588f5ff6e7a1d6feb990e1244057d6874f62be0167f",
+    "data/campaign/growth_targets.json": "83a0b905979e443f76a82cae4e4d80e51c6c74cd5bc90763db031ab9c50df704",
     "data/campaign/slay_board.json": "f39dcce87997eaebee2a8ee5de9ebe687d05a2120bc19a1879eb28145a41d719",
     "data/campaign/stages.json": "d1731d8eaf282369f29ec72ce5efab8928771de1a1191d4e1b62e0cf0388f87a",
     "data/campaign/wancheng_streets.json": "3ea5adf1521eb3e3e3f4b4f980cb4f5215e30ab47ff37b184238a7d99ff3d863",
@@ -22289,9 +22429,9 @@
     "src/board/monopoly_route_cursor.gd": "b853f6164ef929982311eb21e81edd4651fd52abcdcc05c0f11fd796e1c6ca6c",
     "src/board/pokemon_board_model.gd": "a9e10b7f4c8edb0b89f671bc1995e6ba23f670238017db79db8ad674339a4e6d",
     "src/board/slay_route_map.gd": "1146fd533f521bc59e4df2bdc92fb0ef093b502607211eade44037fca312eef0",
-    "src/campaign/campaign_difficulty.gd": "86fcacf66a7ab1e81596214a1bd2f071f0adda928a19c0f9bb33f2d15bd93e3d",
+    "src/campaign/campaign_difficulty.gd": "841ac90c7784f6bf7940198c588e339ff992873f79d1066536a73eaa197c6b80",
     "src/campaign/field_run.gd": "edf2aba648a85de5e0cad22f33bcb4399a387b6980c05a3a9ab87bef1e40e6c4",
-    "src/campaign/formation_content.gd": "9a4dcbad438d6e2400816d4feec5d691cac59d41eef9a0fadfadec0d8b5b31f0",
+    "src/campaign/formation_content.gd": "42495dc25d736dcab1983f356a8d88ba0cfe3382b69237a21e561259d8f3ffe6",
     "src/campaign/monopoly_run.gd": "fdaf2ae7d77c881f5c14250e91c11ea456890d512f984f215b7a7c33afff810b",
     "src/campaign/slay_run.gd": "a5f2af3abb712b2aace3946a15012db32e89e32366ac368a074dab7e6146e4c4",
     "src/meta/playfab/local_campaign_commands.gd": "578fd339d73f1017c2add7dbda1d8b38ac22aae866e25d02598cbb2581d93a4d",
